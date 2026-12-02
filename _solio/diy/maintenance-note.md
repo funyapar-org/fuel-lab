@@ -4,7 +4,6 @@ title: メンテナンスノート
 description: 整備ログを時系列降順で表示します
 category: solio
 tags:
-  - diy
   - maintenance
   - solio-ma26s
 date: 2026-12-02 05:50:00 +0900

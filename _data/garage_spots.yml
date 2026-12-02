@@ -16,7 +16,9 @@ engine_zoom:
       top: 62
       left: 41
 
-    - maintenance_id: 
+    - maintenance_id: refill_window_washer_fluid
+      top: 55
+      left: 7
 
 # Bピラー（タイヤ空気圧・メンテナンスシール）
 b_pillar:
