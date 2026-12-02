@@ -1,0 +1,355 @@
+# _data/maintenance.yml
+# - id: tire_wheel_change
+#   date: "2028-12-25" # 未来の予定もそのまま記述可能
+#   title: "タイヤ・ホイール変更"
+#   category: "タイヤ・ホイール"
+#   type: periodic # periodic (定期)/ repair (不具合対応・修理)/ inspection (点検)/ costom (カスタム・改造)
+#   description: 軽量ホイールと転がり抵抗AAAタイヤに変更し、燃費向上を狙う
+#   performer: "shop" # diy / shop
+#   status: "planned" # planned / done / record_only (記録のみ)
+#   url: "/solio/fuel-optimization-by-tire/"
+#   summary: "ヴァレットアンクレイの軽量ホイールとAE-01Fのタイヤのセットに交換予定。"
+#   note: "タイヤショップで交換かDIYで交換かは未定。"
+
+- id: tappet_cover_assy_replace
+  date: "2029-08-01"
+  title: "タペットカバー一式交換"
+  category: "エンジン"
+  type: repair
+  performer: diy
+  status: "planned"
+  url: ""
+  summary: "オイル滲み症状が出る旧型タペットカバーを新設計のものに交換する。"
+  note: "この2030年まではDBA-MA26Sの新品のタペットカバーASSYは購入できる見込み。"
+  issue_id: tappet-cover-seepage
+
+- id: mandatory_car_inspection
+  date: "2027-08-01"
+  title: "車検"
+  category: "点検"
+  type: periodic
+  performer: "shop"
+  status: record_only
+  url: ""
+  summary: "購入店での車検実施予定。"
+  note: ""
+
+- id: tire_wheel_change
+  date: "2028-12-25"
+  title: "タイヤ・ホイール変更"
+  category: "タイヤ・ホイール"
+  type: costom
+  performer: "shop"
+  status: "planned"
+  url: "/solio/fuel-optimization-by-tire/"
+  summary: "ヴァレットアンクレイの軽量ホイールとAE-01Fのタイヤのセットに交換し燃費向上を狙う。"
+  note: "タイヤショップで交換かDIYで交換かは未定。"
+
+- id: "cvt_fluid_change"
+  date: "2027-02-01"
+  title: "CVTフルード（グリーン2）部分交換"
+  category: "駆動系"
+  type: periodic
+  performer: diy
+  status: "planned"
+  url: ""
+  summary: "スズキ純正CVTフルードグリーン2を使用した上抜き方式での部分交換予定。"
+  note: "スズキ純正CVTフルードグリーン2が売り切れで入手困難なため、入荷次第作業予定。"
+
+- id: cc_water_protect_coating
+  date: "2026-11-20"
+  title: "【3層目】CCウォータープロテクト施工"
+  category: "外装系"
+  type: periodic
+  performer: diy
+  status: done
+  url: ""
+  summary: "洗車頻度を下げるため3層構造のコーティングの3層目CCウォータープロテクトをDIYで施工。"
+  note: "グラフェンコーティング保護のための犠牲被膜。紫外線削減担当。"
+
+- id: set_waterproof_molding_on_bonnet
+  date: "2026-11-16"
+  title: "ボンネットの隙間に防水モールを設置"
+  category: "エンジンルーム"
+  type: costom
+  performer: diy
+  status: done
+  url: ""
+  summary: "エンジンルームへの雨水侵入を防ぎ、ボンネット裏のスケール抑制やエンジンルームの錆防止を狙う。"
+  note: ""
+
+- id: geo_ceramic_coating_hydrophilic_type
+  date: "2026-11-19"
+  title: "【2層目】GEOセラミックコーティング親水タイプ施工"
+  category: "外装系"
+  type: periodic
+  performer: diy
+  status: done
+  url: ""
+  summary: "洗車頻度を下げるため3層構造のコーティングの2層目GEOセラミックコーティング親水対応をDIYで施工。"
+  note: "グラフェンコーティング保護のための犠牲被膜。酸素遮断担当。"
+
+- id: diy_detail_graphene_coating2
+  date: "2026-11-13"
+  title: "【1層目】DIYDetailグラフェンコーティング3年耐久の施工の後半"
+  category: "外装系"
+  type: periodic
+  performer: diy
+  status: done
+  url: ""
+  summary: "洗車頻度を下げるため3層構造のコーティングの1層目のDIYDetailグラフェンコーティングを施工。"
+  note: "1時間は水濡れ厳禁。完全硬化まで7日間待つ。"
+
+- id: anti_rust_painting_for_wheels
+  date: "2026-11-12"
+  title: "純正スチールホイールをシャーシブラックで防錆塗装"
+  category: "外装系"
+  type: repair
+  performer: diy
+  status: done
+  url: ""
+  summary: "パーツクリーナーで一部はがしてしまった純正スチールホイールの塗装をシャーシブラックで防錆塗装し直した。"
+  note: "いくら油汚れが強くて脱脂作業が面倒でもパーツクリーナーで塗装まではがしちゃダメ。"
+
+- id: diy_detail_graphene_coating1
+  date: "2026-11-11"
+  title: "【1層目】DIYDetailグラフェンコーティング3年耐久の施工の前半"
+  category: "外装系"
+  type: periodic
+  performer: diy
+  status: done
+  url: ""
+  summary: "洗車頻度を下げるため3層構造のコーティングの1層目のDIYDetailグラフェンコーティングを施工。"
+  note: "リアと左サイドとホイールを残しコーティング剤が足りなくなり中断。ホイールの脱脂にパーツクリーナーを使ったら一部塗装がはがれてしまった。"
+
+- id: remove_yellowing_from_headlights_by_polishing
+  date: "2026-11-10"
+  title: "ヘッドライトの黄変を研磨で除去"
+  category: "外装系"
+  type: repair
+  performer: diy
+  status: done
+  url: ""
+  summary: "ヘッドライトの黄変を研磨で除去しグラフェンコーティングに備える。"
+  note: ""
+
+- id: wiper_coating
+  date: "2026-11-08"
+  title: "ワイパーにビビり防止剤を塗布"
+  category: "外装系"
+  type: periodic
+  performer: diy
+  status: done
+  url: ""
+  summary: "ワイパーにDJのビビり防止剤を塗布しゼロウィンドウコートの寿命を延ばす。"
+  note: ""
+
+- id: zero_window_front_glass_coating
+  date: "2026-11-06"
+  title: "ゼロウィンドウガラスコーティング施工"
+  category: "外装系"
+  type: periodic
+  performer: diy
+  status: done
+  url: ""
+  summary: "洗車頻度を下げるためフロントガラス、フロントドアガラスにゼロウィンドウコートを施工。"
+  note: "CCウォーターゴールドの積層をキイロビンでの剥がすのに時間がかかり地獄だった。"
+
+- id: plug_coil_inspection
+  date: "2026-10-30"
+  title: "イグニッションコイル・プラグホール点検"
+  category: "点火系"
+  type: inspection
+  performer: diy
+  status: done
+  url: ""
+  summary: "プラグホールのオイル滲み有無の確認と、タペットカバーボルト周辺の滲み経過観察。"
+  note: "3番・4番側ボルト周辺にわずかな滲みあり（記録写真撮影）"
+  issue_id: tappet_cover_seepage # ← 逆引きも必要なら持たせる
+
+- id: air_cleaner_filter_change_2026
+  date: "2026-10-23"
+  title: "エアクリーナーフィルター交換"
+  category: "吸気系"
+  type: periodic
+  performer: diy
+  status: done
+  url: "/solio/diy/intake/air-cleaner-filter-replacement/"
+  summary: "エアクリーナーフィルターを新品に交換したら燃費が向上した。"
+  note: "古いフィルターは新車時から交換されていなかったのかもしれない。"
+
+- id: lubricate_fuel_filler_door_hinge
+  date: "2026-10-18"
+  title: "開かなくなった給油扉のヒンジにシリコンスプレーで注油して潤滑する"
+  cateory: "外装系"
+  type: repair
+  performer: diy
+  status: done
+  url: ""
+  summary: "手持ちのシリコンスプレーで復活した。"
+  note: "施工直後は気持ちいくらいパッカーンと開く。"
+
+- id: radiator_cap_change
+  date: "2026-10-16"
+  title: "ラジエーターキャップ交換"
+  category: "冷却系"
+  type: periodic
+  performer: diy
+  status: done
+  url: ""
+  summary: "メインタンクのクーラントが毎日微減するのでラジエーターキャップ新品交換。"
+  note: "後日この微減はメインタンクが冷間時に若干負圧になっていることが原因だったので交換は不要だったことが判明。"
+
+- id: sllc_refill
+  date: "2026-10-13"
+  title: "スーパーロングライフクーラント補充"
+  category: "冷却系"
+  type: periodic
+  performer: diy
+  status: done
+  url: ""
+  summary: "リザーバータンクへのスーパーロングライフクーラント補充。"
+  note: ""
+
+- id: refill_window_washer_fluid
+  date: "2026-10-13"
+  title: "ウィンドウウォッシャー液補充"
+  category: "外装系"
+  type: periodic
+  performer: diy
+  status: done
+  url: ""
+  summary: "ウォッシャー液はほぼつかわない運用なので一番安い一般用を選択"
+  note: ""
+
+- id: ac_additive_injection_2026
+  date: "2026-07-30"
+  title: "エアコン添加剤注入"
+  category: "空調系"
+  type: periodic
+  performer: diy
+  status: done
+  url: ""
+  summary: "エアコン添加剤を使用しエアコンの効きを上げ燃費向上を狙う"
+  note: ""
+
+- id: ac_filter_change_2026
+  date: "2026-07-30"
+  title: "エアコンフィルター定期交換"
+  category: "空調系"
+  type: periodic
+  performer: diy
+  status: done
+  url: ""
+  summary: "エアコンフィルター交換を行い臭いの解消とエアコンの効きやすさを上げる"
+  note: "Amazonで互換フィルタ1個当たり839円(税込)"
+
+- id: ac_evap_cleaning_2026
+  date: "2026-07-30"
+  title: "エアコンエバポレーター洗浄"
+  category: "空調系"
+  type: periodic
+  performer: diy
+  status: done
+  url: ""
+  summary: "エアコンフィルター交換を行い臭いの解消とエアコンの効きやすさを上げる"
+  note: "Amazonでエバポレーター洗浄剤1本2118円(税込)"
+
+- id: tire_air_pressure_change
+  date: "2026-07-22"
+  title: "スタンドで調整するタイヤ空気圧を規定値から規定値+20kPaに変更"
+  category: "タイヤ・ホイール"
+  type: costom
+  performer: diy
+  status: done
+  url: "/solio/tire-pressure-rabbit-hole/"
+  summary: "タイヤ空気圧をスタンドで調整する際に規定値で調整していたが、温間時なので冷間時は規定値以下になっていた。"
+  note: ""
+
+- id: remove_yellowing_from_headlights_by_zero_revive
+  date: "2026-06-29"
+  title: "ヘッドライトの黄変をゼロリバイブで除去"
+  category: "外装系"
+  type: repair
+  performer: diy
+  status: done
+  url: ""
+  summary: "ヘッドライトの黄変が気になるのでゼロリバイブで除去。"
+  note: "黄ばみ完全除去とまでは至らなかったがかなりきれいになった。"
+
+- id: oil_viscosity_change_0W-16
+  date: "2026-06-26"
+  title: "燃費向上のためエンジンオイル粘度を5W-30から0W-16に変更"
+  cateory: "駆動系"
+  type: periodic
+  performer: shop
+  status: done
+  url: "/solio/solio-oil-viscosity-fuel-economy/"
+  summary: "効果を確かめる前に気温が上がりエアコン使用による燃費低下でよく分からなくなった。"
+  note: "低温時の柔らかさも変わるので冬の燃費低下率もマシになる見込み。"
+
+- id: tire_rotation
+  date: "2026-06-26"
+  title: "タイヤの減りの均一化のためタイヤローテーションを実行"
+  cateory: "タイヤ・ホイール"
+  type: periodic
+  performer: shop
+  status: done
+  url: "/knowledge/tire-rotation-worth-it/"
+  summary: "施工時フロントとリアの溝の深さの差は0.5㎜程度だった。"
+  note: "1㎜程度の差が出てからやったほうがコスパがいいらしい。"
+
+- id: rear_window_film_application
+  date: "2026-08-04"
+  title: "家用外張り断熱フィルムを後席ドアガラス、リアクウォーターガラス、リアガラスに施工"
+  category: "車内快適性"
+  type: costom
+  performer: diy
+  status: done
+  url: ""
+  summary: "IR反射率が55%、吸収率30%という性能のフィルムを施工。"
+  note: "リア系のガラスは透過率の法的リスクがないので断熱性能優先で選択しました。"
+
+- id: front_door_window_film_application
+  date: "2026-05-15"
+  title: "フロントドアガラスフィルムを施工し遮熱性を高めてエアコン使用頻度を下げる"
+  category: "車内快適性"
+  type: costom
+  performer: diy
+  status: done
+  url: "/solio/diy/aircon/front-side-tint/"
+  summary: "可視光透過率89%でありながら赤外線カット率88%のフィルムを施工。"
+  note: "そこまで効果を感じないので元々のガラスに赤外線カット能力がある可能性が高い。"
+
+- id: fcr062_2026_05
+  date: "2026-05-03"
+  title: "エンジンオイル交換前に燃料添加剤FCR062を添加してエンジン内の汚れを除去する"
+  category: "点火系"
+  type: periodic
+  performer: diy
+  status: record_only
+  url: ""
+  summary: "FCR062によって取れた汚れはエンジンオイルを汚すのでエンジンオイル交換前に行うのがベスト。"
+  note: ""
+
+- id: throttle_cleaning_2026
+  date: "2026-01-10"
+  title: "スロットルバタフライを清掃しアクセル応答性向上と燃費向上を狙う"
+  category: "吸気系"
+  type: periodic
+  performer: diy
+  status: done
+  url: "/solio/diy/intake/solio-throttle-body-cleaning/"
+  summary: "スロットルバタフライはFCR062で奇麗にならないので定期的に分解して清掃すると性能低下を避けられる。"
+  note: ""
+
+- id: "fcr062_2025_09"
+  date: "2025-09-23"
+  title: "燃料添加剤FCR062を添加してアイドル時の以上回転数を改善した"
+  category: "点火系"
+  type: repair
+  performer: diy
+  status: done
+  url: "/solio/diy/fuel/fcr062-effect/"
+  summary: "アイドル時の回転数が高く、燃費に悪影響を与えている可能性があるため、燃料添加剤FCR062を添加して改善を狙った。"
+  note: "以降エンジンオイル交換時期の手前でFCR062を定期的に添加しエンジン内のカーボン除去を狙う。"

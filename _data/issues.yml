@@ -1,0 +1,64 @@
+# _data/issues.yml（不具合・経過観察ログ）
+- id: tappet_cover_seepage
+  title: タペットカバーボルト周辺のオイル滲み
+  status: monitoring             # monitoring (経過観察) / scheduled (整備予定) / resolved (解消済み)
+  detected_date: 2026-11-15
+  symptom: プラグホール点検時にボルト周辺の軽微な滲みを確認。
+  related_maintenance_ids:       # ← ここで maintenance.yml のIDと紐づける！
+    - plug_coil_inspection
+    - tappet_cover_assy_replace
+
+- id: headlight_yellowing
+  title: ヘッドライトの黄変
+  status: resolved
+  detected_date: 2026-11-09
+  symptom: ヘッドライトの黄変が進行しており、グラフェンコーティングでそのまま覆ってしまうのはまずい。
+  related_maintenance_ids:
+    - remove_yellowing_from_headlights_by_polishing
+
+- id: needs_reduce_car_washing
+  title: 復職するので洗車頻度を下げなければならない
+  status: resolved             
+  detected_date: 2026-10-22
+  symptom: コーティングなどを活用し防汚性を高め、洗車頻度を下げる。
+  related_maintenance_ids:
+    - zero_window_front_glass_coating
+    - wiper_coating
+    - anti_rust_painting_for_wheels
+    - diy_detail_graphene_coating1
+    - diy_detail_graphene_coating2
+    - geo_ceramic_coating_hydrophilic_type
+    - cc_water_protect_coating
+
+- id: fuel_filler_door_not_open
+  title: 給油扉があかない
+  status: resolved
+  detected_date: 2026-10-17
+  symptom: スタンドで給油扉があかない問題発生。給油扉を押したり揺らしたりして何とか開いたがヒンジに注油が必要そうだ。
+  related_maintenance_ids:
+
+
+- id: ac_smells_bad_2026
+  title: エアコンが臭い
+  status: resolved
+  detected_date: 2026-07-13
+  symptom: エアコンが匂ってきたのでエアコンフィルター交換とエバポレーター洗浄を行う
+  related_maintenance_ids:
+    - ac_filter_change_2026
+    - ac_evap_cleaning_2026
+
+- id: oil_viscosity_hard
+  title: エンジンオイルが0W-16ではなく5W-30になっていた
+  status: resolved
+  detected_date: 2026-02-25
+  symptom: 中古車販売店で販売時にソリオのエンジンオイルは5W-30になっていた
+  related_maintenance_ids:
+    - fcr062_2025_09
+
+- id: idle_rev_high
+  title: アイドリング時の回転数が高い
+  status: resolved             
+  detected_date: 2025-09-20
+  symptom: 暖気後のアイドリング時の回転数が規定よりも400RPMも高く異常燃焼している可能性が高い。
+  related_maintenance_ids:
+    - fcr062_2025_09

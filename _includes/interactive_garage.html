@@ -132,7 +132,38 @@
     </div>
   </div>
 
+  {% assign total_maint = site.data.maintenance | size %}
+  {% assign planned_maint = site.data.maintenance | where: "status", "planned" | size %}
+
+  <div class="mt-4 pt-2">
+    <div class="card bg-dark text-light border-secondary shadow-sm garage-cta-card">
+      <div class="card-body p-3 p-md-4 d-flex flex-column flex-md-row align-items-start align-items-md-center justify-content-between gap-3">
+        
+        <div>
+          <div class="d-flex align-items-center gap-2 mb-1">
+            <span class="badge bg-warning text-dark fw-bold">MAINTENANCE LOG</span>
+            {% if total_maint > 0 %}
+              <span class="small text-secondary">全 {{ total_maint }} 件記録{% if planned_maint > 0 %} / 予定 {{ planned_maint }} 件{% endif %}</span>
+            {% endif %}
+          </div>
+          <h2 class="h5 fw-bold mb-1 text-white">
+            <i class="bi bi-journal-check text-warning me-2"></i>ソリオ メンテナンスノート（整備記録・予定一覧）
+          </h2>
+          <p class="small text-secondary mb-0">
+            定期交換サイクル・DIY作業履歴・今後の整備予定を一覧で確認できます。
+          </p>
+        </div>
+
+        <a href="{{ '/solio/diy/maintenance-note/' | relative_url }}" class="btn btn-outline-warning fw-semibold text-nowrap px-4 py-2 align-self-stretch align-self-md-center text-center">
+          整備一覧を開く <i class="bi bi-arrow-right ms-1"></i>
+        </a>
+
+      </div>
+    </div>
+  </div>
+
 </div>
+
 
 <style>
   @keyframes garageTouchPulse {
@@ -247,11 +278,43 @@
     line-height: 1.25;
     white-space: nowrap;
   }
+
+  .garage-cta-card {
+    border-left: 4px solid #ffc107 !important;
+    transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .garage-cta-card:hover {
+    transform: translateY(-2px);
+    border-color: #ffc107 !important;
+    box-shadow: 0 0.5rem 1rem rgba(255, 193, 7, 0.12) !important;
+  }
 </style>
 
 <script>
 (() => {
-  const GARAGE_DATA = {{ site.data.garage_spots | jsonify }};
+  // _includes/interactive_garage.html の <script> 冒頭を変更
+  const RAW_GARAGE_DATA = {{ site.data.garage_spots | jsonify }};
+  const MAINTENANCE_LIST = {{ site.data.maintenance | jsonify }};
+
+  // IDをキーにした高速検索用マップを作成
+  const MAINTENANCE_MAP = Object.fromEntries(
+    (Array.isArray(MAINTENANCE_LIST) ? MAINTENANCE_LIST : []).map(item => [item.id, item])
+  );
+
+  // 各ビューのスポットにマスターデータの情報を結合
+  const GARAGE_DATA = Object.fromEntries(
+    Object.entries(RAW_GARAGE_DATA || {}).map(([viewKey, viewCfg]) => {
+      const mergedSpots = (viewCfg.spots || [])
+        .map(spot => {
+          const master = MAINTENANCE_MAP[spot.maintenance_id];
+          if (!master) return null;
+          return { ...master, top: spot.top, left: spot.left };
+        })
+        .filter(Boolean);
+      return [viewKey, { ...viewCfg, spots: mergedSpots }];
+    })
+  );
   const STORAGE_KEY = 'solio_garage_last_visit';
 
   const imgFrontOff = document.getElementById('img-front-off');
@@ -457,7 +520,13 @@ const spotDialog = document.getElementById('spot-dialog');
       newBadgeEl.classList.toggle('d-none', !isNew);
     }
 
-    if (isReady) {
+    if (spot.status === 'record_only') {
+      linkEl.removeAttribute('href');
+      linkEl.textContent = '整備記録のみ';
+      linkEl.className = 'btn btn-outline-secondary btn-sm disabled';
+      linkEl.setAttribute('aria-disabled', 'true');
+      linkEl.setAttribute('tabindex', '-1');
+    } else if (spot.status === 'done' && spot.url) {
       linkEl.href = spot.url;
       linkEl.textContent = '記事を読む ＞';
       linkEl.className = 'btn btn-primary btn-sm';
