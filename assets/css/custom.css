@@ -79,10 +79,15 @@ h3 {
 }
 
 
+.legend-base {
 
-.legend-prediction {
+  border-top: 2px dashed #535864;
+}
 
-  border-top: 2px dotted #fdb633;
+
+.legend-goal {
+
+  border-top: 2px dashed #fdb633;
 }
 
 

@@ -180,13 +180,13 @@
 
 - id: lubricate_fuel_filler_door_hinge
   date: "2026-10-18"
-  title: "開かなくなった給油扉のヒンジにシリコンスプレーで注油して潤滑する"
+  title: "開かなくなった給油扉のメンテナンス"
   cateory: "外装系"
   type: repair
   performer: diy
   status: done
   url: ""
-  summary: "手持ちのシリコンスプレーで復活した。"
+  summary: "給油扉に手持ちのシリコンスプレーで注油して潤滑したら復活した。"
   note: "施工直後は気持ちいくらいパッカーンと開く。"
 
 - id: radiator_cap_change
@@ -257,7 +257,7 @@
 
 - id: tire_air_pressure_change
   date: "2026-07-22"
-  title: "スタンドで調整するタイヤ空気圧を規定値から規定値+20kPaに変更"
+  title: "タイヤ空気圧を規定値から規定値+20kPaに変更"
   category: "タイヤ・ホイール"
   type: costom
   performer: diy
@@ -268,7 +268,7 @@
 
 - id: remove_yellowing_from_headlights_by_zero_revive
   date: "2026-06-29"
-  title: "ヘッドライトの黄変をゼロリバイブで除去"
+  title: "ヘッドライトの黄変を除去"
   category: "外装系"
   type: repair
   performer: diy
@@ -279,14 +279,14 @@
 
 - id: oil_viscosity_change_0W-16
   date: "2026-06-26"
-  title: "燃費向上のためエンジンオイル粘度を5W-30から0W-16に変更"
+  title: "エンジンオイル粘度を5W-30から0W-16に変更"
   cateory: "駆動系"
   type: periodic
   performer: shop
   status: done
   url: "/solio/solio-oil-viscosity-fuel-economy/"
-  summary: "効果を確かめる前に気温が上がりエアコン使用による燃費低下でよく分からなくなった。"
-  note: "低温時の柔らかさも変わるので冬の燃費低下率もマシになる見込み。"
+  summary: "燃費向上を狙い、エンジンオイルの粘度を5W-30から0W-16に変更。フィルターも交換。"
+  note: "効果を確かめる前に気温が上がりエアコン使用による燃費低下でよく分からなくなった。低温時の柔らかさも変わるので冬の燃費低下率もマシになる見込み。"
 
 - id: tire_rotation
   date: "2026-06-26"
@@ -301,29 +301,29 @@
 
 - id: rear_window_film_application
   date: "2026-08-04"
-  title: "家用外張り断熱フィルムを後席ドアガラス、リアクウォーターガラス、リアガラスに施工"
+  title: "家用外張り断熱フィルムを後席以降のガラスに施工"
   category: "車内快適性"
   type: costom
   performer: diy
   status: done
   url: ""
-  summary: "IR反射率が55%、吸収率30%という性能のフィルムを施工。"
-  note: "リア系のガラスは透過率の法的リスクがないので断熱性能優先で選択しました。"
+  summary: "遮熱性を高め、エアコン使用率を下げることで燃費向上を狙う。"
+  note: "IR反射率が55%、吸収率30%という性能のフィルムを施工。"
 
 - id: front_door_window_film_application
   date: "2026-05-15"
-  title: "フロントドアガラスフィルムを施工し遮熱性を高めてエアコン使用頻度を下げる"
+  title: "フロントドアガラスフィルムを施工"
   category: "車内快適性"
   type: costom
   performer: diy
   status: done
   url: "/solio/diy/aircon/front-side-tint/"
-  summary: "可視光透過率89%でありながら赤外線カット率88%のフィルムを施工。"
-  note: "そこまで効果を感じないので元々のガラスに赤外線カット能力がある可能性が高い。"
+  summary: "遮熱性を高め、エアコン使用率を下げることで燃費向上を狙う。"
+  note: "可視光透過率89%でありながら赤外線カット率88%のフィルムを施工。"
 
 - id: fcr062_2026_05
   date: "2026-05-03"
-  title: "エンジンオイル交換前に燃料添加剤FCR062を添加してエンジン内の汚れを除去する"
+  title: "エンジンオイル交換前にFCR062を添加"
   category: "点火系"
   type: periodic
   performer: diy
@@ -334,18 +334,18 @@
 
 - id: throttle_cleaning_2026
   date: "2026-01-10"
-  title: "スロットルバタフライを清掃しアクセル応答性向上と燃費向上を狙う"
+  title: "スロットルバタフライを清掃"
   category: "吸気系"
   type: periodic
   performer: diy
   status: done
   url: "/solio/diy/intake/solio-throttle-body-cleaning/"
-  summary: "スロットルバタフライはFCR062で奇麗にならないので定期的に分解して清掃すると性能低下を避けられる。"
-  note: ""
+  summary: "アクセル応答性向上と燃費向上を狙った。"
+  note: "スロットルバタフライはFCR062で奇麗にならないので定期的に分解して清掃すると性能低下を避けられる。"
 
 - id: "fcr062_2025_09"
   date: "2025-09-23"
-  title: "燃料添加剤FCR062を添加してアイドル時の以上回転数を改善した"
+  title: "FCR062でアイドル時の以上回転数を改善した"
   category: "点火系"
   type: repair
   performer: diy
