@@ -119,7 +119,7 @@ maintenance.forEach(m => {
 });
 
 const futureMaxDate = new Date(maxTime);
-futureMaxDate.setDate(futureMaxDate.getDate() + 30);
+futureMaxDate.setDate(futureMaxDate.getDate() + 30); // 30日後まで表示
 
 /*
 |------------------------------------------------------------------
@@ -515,7 +515,7 @@ window.addEventListener('load', () => {
   const totalPixelWidth = container.scrollWidth;
   const latestPixelPosition = (latestOffset / totalRange) * totalPixelWidth;
 
-  let targetScroll = latestPixelPosition - (container.clientWidth / 2);
+  let targetScroll = latestPixelPosition - (container.clientWidth / 3);
   const maxScroll = container.scrollWidth - container.clientWidth;
   targetScroll = Math.max(0, targetScroll);
   targetScroll = Math.min(targetScroll, maxScroll);
