@@ -547,3 +547,19 @@
     tread_depth_mm_f: 5.3
     tread_depth_mm_r: 5.2
     rotation_count: 1
+
+- date: 2026-12-09
+  odometer: 33582
+  fuel: 18.60
+  price_per_liter: 158
+  note: 相方の燃費運転スコアが90点前後に安定。
+  conditions:
+    oil: 0w-16
+    tire: eg01
+    tire_size: 165/70R14
+    wheel: oem_steel
+    pressure_kpa_f: 270
+    pressure_kpa_r: 240
+    tread_depth_mm_f: 5.3
+    tread_depth_mm_r: 5.2
+    rotation_count: 1
