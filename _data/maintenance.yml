@@ -11,6 +11,17 @@
 #   summary: "ヴァレットアンクレイの軽量ホイールとAE-01Fのタイヤのセットに交換予定。"
 #   note: "タイヤショップで交換かDIYで交換かは未定。"
 
+- id: iron_removal_for_roof
+  date: "2026-12-11"
+  title: "ルーフの水シミ・鉄粉除去"
+  category: "外装系"
+  type: periodic
+  performer: diy
+  status: done
+  url: ""
+  summary: "ルーフがざらつくので水シミ除去を行ったが、鉄粉も付着していてざらついたままだったので鉄粉除去も行った。"
+  note: "DCMの鉄粉除去剤は鉄粉除去剤としては弱いが今回の鉄粉は1か月で溜まった軽微なものなので十分除去できた。鉄粉を溜めない洗車頻度が求められる。"
+
 - id: tappet_cover_assy_replace
   date: "2029-08-01"
   title: "タペットカバー一式交換"
@@ -178,7 +189,7 @@
   summary: "エアクリーナーフィルターを新品に交換したら燃費が向上した。"
   note: "古いフィルターは新車時から交換されていなかったのかもしれない。"
 
-- id: lubricate_fuel_filler_door_hinge
+- id: fuel_filler_door_hinge_lubrication
   date: "2026-10-18"
   title: "開かなくなった給油扉のメンテナンス"
   cateory: "外装系"

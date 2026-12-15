@@ -59,6 +59,24 @@
   </div>
 </div>
 
+<!-- 課題（issues.yml）詳細ダイアログ -->
+<div class="modal fade" id="issueDetailModal" tabindex="-1" aria-labelledby="issueDetailModalLabel" aria-hidden="true" data-bs-theme="dark">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content border-secondary">
+      <div class="modal-header border-secondary">
+        <h3 class="modal-title fs-5" id="issueDetailModalLabel">課題・気付き記録</h3>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="閉じる"></button>
+      </div>
+      <div class="modal-body" id="issueDetailModalBody">
+        <!-- JSで動的に描画 -->
+      </div>
+      <div class="modal-footer border-secondary">
+        <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">閉じる</button>
+      </div>
+    </div>
+  </div>
+</div>
+
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chartjs-adapter-date-fns"></script>
 <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-annotation@3.0.1/dist/chartjs-plugin-annotation.min.js"></script>
@@ -86,11 +104,47 @@ const maintenance =
 const vehicleStates =
   {{ site.data.fuel_model.vehicle_states | jsonify }};
 
+const issues =
+  {{ site.data.issues | jsonify }};
+
 const siteBaseurl = "{{ site.baseurl }}";
 
 /*
 |------------------------------------------------------------------
-| 最新給油日
+| 共通ユーティリティ関数
+|------------------------------------------------------------------
+*/
+function toDateTimestamp(rawDate) {
+  if (!rawDate) return null;
+  const str = String(rawDate).trim();
+
+  const ymdMatch = str.match(/^(\d{4})-(\d{2})-(\d{2})/);
+  if (ymdMatch) {
+    return new Date(Number(ymdMatch[1]), Number(ymdMatch[2]) - 1, Number(ymdMatch[3])).getTime();
+  }
+
+  const ymMatch = str.match(/^(\d{4})-(\d{2})$/);
+  if (ymMatch) {
+    return new Date(Number(ymMatch[1]), Number(ymMatch[2]) - 1, 1).getTime();
+  }
+
+  const parsed = new Date(str).getTime();
+  return Number.isNaN(parsed) ? null : parsed;
+}
+
+function getMaintenanceUrl(item) {
+  const rawLink = item && (item.url || item.link);
+  if (!rawLink) return null;
+  if (/^https?:\/\//.test(rawLink)) return rawLink;
+
+  const normalizedBase = siteBaseurl.replace(/\/+$/, '');
+  const normalizedPath = String(rawLink).startsWith('/') ? String(rawLink) : '/' + String(rawLink);
+  return normalizedBase + normalizedPath;
+}
+
+/*
+|------------------------------------------------------------------
+| 最新給油日・最小日付・最大日付の算出
 |------------------------------------------------------------------
 */
 const latestFuelDate = new Date(
@@ -99,11 +153,6 @@ const latestFuelDate = new Date(
   )
 );
 
-/*
-|------------------------------------------------------------------
-| グラフの最小日付と future max (最大日付) の算出
-|------------------------------------------------------------------
-*/
 const minDate = new Date(normalizedData[0].x);
 
 let maxTime = Math.max(
@@ -111,15 +160,22 @@ let maxTime = Math.max(
   ...predictionMaxData.map(p => new Date(p.x).getTime())
 );
 
-maintenance.forEach(m => {
-  const d = m.date || m.scheduled_date;
-  if (d) {
-    maxTime = Math.max(maxTime, new Date(d).getTime());
+(maintenance || []).forEach(m => {
+  const ts = toDateTimestamp(m.date || m.scheduled_date);
+  if (ts !== null) {
+    maxTime = Math.max(maxTime, ts);
+  }
+});
+
+(issues || []).forEach(issue => {
+  const ts = toDateTimestamp(issue.detected_date);
+  if (ts !== null) {
+    maxTime = Math.max(maxTime, ts);
   }
 });
 
 const futureMaxDate = new Date(maxTime);
-futureMaxDate.setDate(futureMaxDate.getDate() + 30); // 30日後まで表示
+futureMaxDate.setDate(futureMaxDate.getDate() + 30);
 
 /*
 |------------------------------------------------------------------
@@ -127,13 +183,8 @@ futureMaxDate.setDate(futureMaxDate.getDate() + 30); // 30日後まで表示
 |------------------------------------------------------------------
 */
 const annotations = {};
-const maintenanceLabels = {};
-const labelRenderedForDate = {};
 
-/*
-| 1. 初期値 (14.02 km/L) と 目標値 (16.0 km/L) の横線
-|------------------------------------------------------------------
-*/
+/* 1. 初期値 (14.02 km/L) と 目標値 (16.0 km/L) の横線 */
 annotations.baselineFuel = {
   type: 'line',
   yMin: 14.02,
@@ -172,11 +223,7 @@ annotations.targetFuel = {
   }
 };
 
-/*
-| 2. vehicle_state 背景帯（最背面）
-|------------------------------------------------------------------
-*/
-const ctx = document.getElementById('fuelChart');
+/* 2. vehicle_state 背景帯（下から10%の位置にラベル配置） */
 Object.entries(vehicleStates || {}).forEach(([key, state], index) => {
   annotations['state_' + index] = {
     type: 'box',
@@ -189,25 +236,24 @@ Object.entries(vehicleStates || {}).forEach(([key, state], index) => {
     borderWidth: 0,
     drawTime: 'beforeDatasetsDraw',
     label: {
-      display: true,
-      content: state.label,
-      position: 'start',
-      yAdjust: (ctx) => {
-        const area = ctx.chart.chartArea;
-        if (!area) return 0;
-        const height = area.bottom - area.top;
-        return height -(height * 0.10); // 下端から高さの10%分だけ上へずらす
+      display: Boolean(state.label || key),
+      content: state.label || key,
+      position: { x: 'start', y: 'center' },
+      yValue: (ctx) => {
+        const yScale = ctx.chart.scales.y;
+        if (!yScale) return undefined;
+        return yScale.min + (yScale.max - yScale.min) * 0.10;
       },
-      color: 'rgba(173, 181, 189, 0.65)',
+      color: 'rgba(173, 181, 189, 0.75)',
       font: { size: 10 }
     }
   };
 });
 
-/*
-| 3. 施策イベント線（線・ラベルともに控えめにして燃費線を隠さない）
-|------------------------------------------------------------------
-*/
+/* 3. 施策イベント線（maintenance.yml） */
+const maintenanceLabels = {};
+const labelRenderedForDate = {};
+
 (maintenance || []).forEach(m => {
   const eventDate = m.date || m.scheduled_date;
   if (!eventDate) return;
@@ -229,8 +275,7 @@ Object.entries(vehicleStates || {}).forEach(([key, state], index) => {
   const showLabel = !labelRenderedForDate[eventDate];
   labelRenderedForDate[eventDate] = true;
 
-  const key = 'event_' + index;
-  annotations[key] = {
+  annotations['event_' + index] = {
     type: 'line',
     xMin: eventDate,
     xMax: eventDate,
@@ -246,6 +291,48 @@ Object.entries(vehicleStates || {}).forEach(([key, state], index) => {
       yAdjust: 12,
       backgroundColor: 'rgba(33, 37, 41, 0.72)',
       color: 'rgba(222, 226, 230, 0.8)',
+      font: { size: 9 },
+      padding: 2
+    }
+  };
+});
+
+/* 4. 課題・気付き縦線（issues.yml） */
+const issueLabelsByDate = {};
+const issueLabelRenderedForDate = {};
+
+(issues || []).forEach(issue => {
+  const d = issue.detected_date;
+  if (!d) return;
+  if (!issueLabelsByDate[d]) {
+    issueLabelsByDate[d] = [];
+  }
+  issueLabelsByDate[d].push(issue.title);
+});
+
+(issues || []).forEach((issue, index) => {
+  const eventDate = issue.detected_date;
+  if (!eventDate) return;
+
+  const showLabel = !issueLabelRenderedForDate[eventDate];
+  issueLabelRenderedForDate[eventDate] = true;
+
+  annotations['issue_' + index] = {
+    type: 'line',
+    xMin: eventDate,
+    xMax: eventDate,
+    borderColor: 'rgba(177, 151, 252, 0.45)',
+    borderWidth: 1.5,
+    borderDash: issue.status === 'scheduled' ? [4, 4] : [],
+    drawTime: 'beforeDatasetsDraw',
+    label: {
+      display: showLabel,
+      content: issueLabelsByDate[eventDate],
+      position: 'end',
+      rotation: -90,
+      yAdjust: 12,
+      backgroundColor: 'rgba(33, 37, 41, 0.72)',
+      color: 'rgba(216, 180, 254, 0.85)',
       font: { size: 9 },
       padding: 2
     }
@@ -272,6 +359,7 @@ chartWrapper.style.width = `${dynamicWidth}px`;
 | Chart.js 描画
 |------------------------------------------------------------------
 */
+const ctx = document.getElementById('fuelChart');
 const chart = new Chart(ctx, {
   type: 'line',
   data: {
@@ -339,32 +427,6 @@ const chart = new Chart(ctx, {
 | メンテナンス詳細ダイアログ表示ロジック
 |------------------------------------------------------------------
 */
-const modalEl = document.getElementById('maintenanceDetailModal');
-const modalTitleEl = document.getElementById('maintenanceDetailModalLabel');
-const modalBodyEl = document.getElementById('maintenanceDetailModalBody');
-const modalLinkEl = document.getElementById('maintenanceDetailModalLink');
-const maintenanceModal = modalEl && window.bootstrap
-  ? new window.bootstrap.Modal(modalEl)
-  : null;
-
-function resolveArticleUrl(rawLink) {
-  if (!rawLink) return null;
-  if (/^https?:\/\//.test(rawLink)) return rawLink;
-  const normalizedBase = siteBaseurl.replace(/\/+$/, '');
-  const normalizedPath = rawLink.startsWith('/') ? rawLink : '/' + rawLink;
-  return normalizedBase + normalizedPath;
-}
-
-function getMaintenanceUrl(item) {
-  const rawLink = item && (item.url || item.link);
-  if (!rawLink) return null;
-  if (/^https?:\/\//.test(rawLink)) return rawLink;
-
-  const normalizedBase = (typeof siteBaseurl === 'string' ? siteBaseurl : '{{ site.baseurl }}').replace(/\/+$/, '');
-  const normalizedPath = String(rawLink).startsWith('/') ? String(rawLink) : '/' + String(rawLink);
-  return normalizedBase + normalizedPath;
-}
-
 function renderMaintenanceAction(item, url) {
   if (url) {
     return `
@@ -403,18 +465,13 @@ function openMaintenanceDialog(itemsAtDate) {
   const modalEl = document.getElementById('maintenanceDetailModal');
   const modalTitleEl = document.getElementById('maintenanceDetailModalLabel');
   const modalBodyEl = document.getElementById('maintenanceDetailModalBody');
-  const modalLinkEl = document.getElementById('maintenanceDetailModalLink');
-
-  if (!modalEl || !modalTitleEl || !modalBodyEl) {
-    console.warn('モーダル要素 (#maintenanceDetailModal) が見つかりません');
-    return;
-  }
+  if (!modalEl || !modalTitleEl || !modalBodyEl) return;
 
   const first = itemsAtDate[0];
   const eventDate = first.date || first.scheduled_date || '';
   modalTitleEl.textContent = eventDate ? `メンテナンス記録（${eventDate}）` : 'メンテナンス記録';
 
-  const listHtml = itemsAtDate.map((item, idx) => {
+  modalBodyEl.innerHTML = itemsAtDate.map((item, idx) => {
     const url = getMaintenanceUrl(item);
     const isPlanned = item.status === 'planned';
     const badgeText = isPlanned ? '予定' : '実施';
@@ -437,73 +494,186 @@ function openMaintenanceDialog(itemsAtDate) {
     `;
   }).join('');
 
-  modalBodyEl.innerHTML = listHtml;
-
-  if (modalLinkEl) {
-    const primaryUrl = getMaintenanceUrl(first);
-    if (primaryUrl) {
-      modalLinkEl.href = primaryUrl;
-      modalLinkEl.classList.remove('d-none');
-    } else {
-      modalLinkEl.removeAttribute('href');
-      modalLinkEl.classList.add('d-none');
-    }
-  }
-
-  // クリックされた瞬間に Bootstrap Modal インスタンスを取得して表示
   if (window.bootstrap && window.bootstrap.Modal) {
     window.bootstrap.Modal.getOrCreateInstance(modalEl).show();
-  } else {
-    console.error('window.bootstrap が読み込まれていません');
   }
-}
-
-function findNearbyMaintenanceItems(clickedTime) {
-  const oneDay = 24 * 60 * 60 * 1000;
-  const threshold = oneDay * 3;
-  let nearestDate = null;
-  let nearestDiff = Infinity;
-
-  (maintenance || []).forEach(m => {
-    const eventDate = m.date || m.scheduled_date;
-    if (!eventDate) return;
-    const diff = Math.abs(clickedTime - new Date(eventDate).getTime());
-    if (diff < nearestDiff) {
-      nearestDiff = diff;
-      nearestDate = eventDate;
-    }
-  });
-
-  if (!nearestDate || nearestDiff > threshold) return [];
-
-  return (maintenance || []).filter(m => (m.date || m.scheduled_date) === nearestDate);
 }
 
 /*
 |------------------------------------------------------------------
-| クリック＆ホバー イベント
+| 課題（issues.yml）詳細ダイアログ表示ロジック
 |------------------------------------------------------------------
 */
+function formatIssueStatus(status) {
+  switch (status) {
+    case 'monitoring':
+      return { text: '経過観察', badgeClass: 'bg-warning text-dark' };
+    case 'scheduled':
+      return { text: '整備予定', badgeClass: 'bg-info text-dark' };
+    case 'resolved':
+      return { text: '解消済み', badgeClass: 'bg-success' };
+    default:
+      return { text: status || '未設定', badgeClass: 'bg-secondary' };
+  }
+}
+
+function findRelatedMaintenances(issue) {
+  const ids = Array.isArray(issue.related_maintenance_ids)
+    ? issue.related_maintenance_ids
+    : [];
+  if (!ids.length || !Array.isArray(maintenance)) return [];
+
+  const maintById = new Map();
+  maintenance.forEach(m => {
+    if (m && m.id) {
+      maintById.set(m.id, m);
+    }
+  });
+
+  return ids.map(id => maintById.get(id)).filter(Boolean);
+}
+
+function renderRelatedMaintenanceList(relatedItems, rawIds) {
+  if (!relatedItems.length) {
+    if (Array.isArray(rawIds) && rawIds.length) {
+      return `<div class="small text-secondary">紐づく整備ID：${rawIds.join(', ')}（該当レコード未登録）</div>`;
+    }
+    return `<div class="small text-secondary">関連する整備記録はありません</div>`;
+  }
+
+  return relatedItems.map(m => {
+    const url = getMaintenanceUrl(m);
+    const mDate = m.date || m.scheduled_date || '';
+    return `
+      <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 p-2 rounded bg-black bg-opacity-25 border border-secondary mt-2">
+        <div>
+          <div class="small text-secondary">${mDate}</div>
+          <div class="fw-semibold">${m.title}</div>
+        </div>
+        <div>
+          ${url
+            ? `<a href="${url}" class="btn btn-sm btn-warning text-dark fw-semibold">記事を見る <i class="bi bi-arrow-right"></i></a>`
+            : `<span class="badge bg-secondary">${m.status === 'record_only' ? '記録のみ' : 'Comming Soon'}</span>`
+          }
+        </div>
+      </div>
+    `;
+  }).join('');
+}
+
+function openIssueDialog(itemsAtDate) {
+  if (!itemsAtDate || !itemsAtDate.length) return;
+
+  const modalEl = document.getElementById('issueDetailModal');
+  const titleEl = document.getElementById('issueDetailModalLabel');
+  const bodyEl = document.getElementById('issueDetailModalBody');
+  if (!modalEl || !titleEl || !bodyEl) return;
+
+  const firstDate = itemsAtDate[0].detected_date || '';
+  titleEl.textContent = firstDate ? `課題・気付き記録（${firstDate}）` : '課題・気付き記録';
+
+  bodyEl.innerHTML = itemsAtDate.map((issue, idx) => {
+    const st = formatIssueStatus(issue.status);
+    const relatedMaintenances = findRelatedMaintenances(issue);
+    const relatedHtml = renderRelatedMaintenanceList(relatedMaintenances, issue.related_maintenance_ids);
+
+    return `
+      <div class="p-3 rounded border border-secondary ${idx > 0 ? 'mt-3' : ''}">
+        <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+          <span class="badge ${st.badgeClass}">${st.text}</span>
+          ${issue.detected_date ? `<span class="small text-secondary">検知日：${issue.detected_date}</span>` : ''}
+        </div>
+        <h4 class="h6 fw-bold text-light mb-2">${issue.title}</h4>
+        ${issue.symptom ? `<p class="small text-light-emphasis mb-3 lh-lg">${issue.symptom}</p>` : ''}
+        <div class="small fw-bold text-warning mb-1">関連する整備・施策</div>
+        ${relatedHtml}
+      </div>
+    `;
+  }).join('');
+
+  if (window.bootstrap && window.bootstrap.Modal) {
+    window.bootstrap.Modal.getOrCreateInstance(modalEl).show();
+  }
+}
+
+/*
+|------------------------------------------------------------------
+| 統合ヒット判定・クリック＆ホバーイベント（重複定義を解消済み）
+|------------------------------------------------------------------
+*/
+function findNearestTimelineTarget(clickX) {
+  const xScale = chart.scales.x;
+  const pixelThreshold = 16;
+
+  let nearestIssueTs = null;
+  let nearestIssuePxDiff = Infinity;
+
+  (issues || []).forEach(issue => {
+    const ts = toDateTimestamp(issue.detected_date);
+    if (ts === null) return;
+    const lineX = xScale.getPixelForValue(ts);
+    if (Number.isNaN(lineX)) return;
+    const diff = Math.abs(clickX - lineX);
+    if (diff < nearestIssuePxDiff) {
+      nearestIssuePxDiff = diff;
+      nearestIssueTs = ts;
+    }
+  });
+
+  let nearestMaintTs = null;
+  let nearestMaintPxDiff = Infinity;
+
+  (maintenance || []).forEach(m => {
+    const ts = toDateTimestamp(m.date || m.scheduled_date);
+    if (ts === null) return;
+    const lineX = xScale.getPixelForValue(ts);
+    if (Number.isNaN(lineX)) return;
+    const diff = Math.abs(clickX - lineX);
+    if (diff < nearestMaintPxDiff) {
+      nearestMaintPxDiff = diff;
+      nearestMaintTs = ts;
+    }
+  });
+
+  const issueValid = nearestIssueTs !== null && nearestIssuePxDiff <= pixelThreshold;
+  const maintValid = nearestMaintTs !== null && nearestMaintPxDiff <= pixelThreshold;
+
+  if (!issueValid && !maintValid) return null;
+
+  if (issueValid && (!maintValid || nearestIssuePxDiff <= nearestMaintPxDiff)) {
+    return {
+      kind: 'issue',
+      items: (issues || []).filter(i => toDateTimestamp(i.detected_date) === nearestIssueTs)
+    };
+  }
+
+  return {
+    kind: 'maintenance',
+    items: (maintenance || []).filter(m => toDateTimestamp(m.date || m.scheduled_date) === nearestMaintTs)
+  };
+}
+
 ctx.onclick = function(event) {
   const canvasPosition = Chart.helpers.getRelativePosition(event, chart);
-  const clickedTime = chart.scales.x.getValueForPixel(canvasPosition.x);
-  const matched = findNearbyMaintenanceItems(clickedTime);
-  if (matched.length > 0) {
-    openMaintenanceDialog(matched);
+  const target = findNearestTimelineTarget(canvasPosition.x);
+  if (!target) return;
+
+  if (target.kind === 'issue') {
+    openIssueDialog(target.items);
+  } else {
+    openMaintenanceDialog(target.items);
   }
 };
 
 ctx.onmousemove = function(event) {
   const canvasPosition = Chart.helpers.getRelativePosition(event, chart);
-  const clickedTime = chart.scales.x.getValueForPixel(canvasPosition.x);
-  const matched = findNearbyMaintenanceItems(clickedTime);
-  ctx.style.cursor = matched.length > 0 ? 'pointer' : 'default';
+  const target = findNearestTimelineTarget(canvasPosition.x);
+  ctx.style.cursor = target ? 'pointer' : 'default';
 };
 
 /*
 |------------------------------------------------------------------
-| 初期スクロール位置
-| 最新給油日を中央に表示
+| 初期スクロール位置（最新給油日を基準に配置）
 |------------------------------------------------------------------
 */
 window.addEventListener('load', () => {
@@ -521,5 +691,17 @@ window.addEventListener('load', () => {
   targetScroll = Math.min(targetScroll, maxScroll);
 
   container.scrollLeft = targetScroll;
+});
+
+['issueDetailModal', 'maintenanceDetailModal'].forEach(modalId => {
+  const el = document.getElementById(modalId);
+  if (!el) return;
+
+  el.addEventListener('hide.bs.modal', () => {
+    const active = document.activeElement;
+    if (active && el.contains(active)) {
+      active.blur();
+    }
+  });
 });
 </script>

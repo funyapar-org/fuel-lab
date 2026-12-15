@@ -1,12 +1,20 @@
 # _data/issues.yml（不具合・経過観察ログ）
-- id: tappet_cover_seepage
-  title: タペットカバーボルト周辺のオイル滲み
-  status: monitoring             # monitoring (経過観察) / scheduled (整備予定) / resolved (解消済み)
-  detected_date: 2026-11-15
-  symptom: プラグホール点検時にボルト周辺の軽微な滲みを確認。
-  related_maintenance_ids:       # ← ここで maintenance.yml のIDと紐づける！
-    - plug_coil_inspection
-    - tappet_cover_assy_replace
+# - id: tappet_cover_seepage
+#   title: タペットカバーボルト周辺のオイル滲み
+#   status: monitoring             # monitoring (経過観察) / scheduled (整備予定) / resolved (解消済み)
+#   detected_date: 2026-10-31
+#   symptom: プラグホール点検時にボルト周辺の軽微な滲みを確認。
+#   related_maintenance_ids:       # ← ここで maintenance.yml のIDと紐づける！
+#     - plug_coil_inspection
+#     - tappet_cover_assy_replace
+
+- id: roof_descaling_is_required
+  title: ルーフの水シミ除去が必要
+  status: resolved
+  detected_date: 2026-12-01
+  symptom: ルーフがざらつくので水シミ除去が必要かもしれない。
+  related_maintenance_ids:
+    - iron_removal_for_roof
 
 - id: headlight_yellowing
   title: ヘッドライトの黄変
@@ -15,6 +23,15 @@
   symptom: ヘッドライトの黄変が進行しており、グラフェンコーティングでそのまま覆ってしまうのはまずい。
   related_maintenance_ids:
     - remove_yellowing_from_headlights_by_polishing
+
+- id: tappet_cover_seepage
+  title: タペットカバーボルト周辺のオイル滲み
+  status: monitoring             # monitoring (経過観察) / scheduled (整備予定) / resolved (解消済み)
+  detected_date: 2026-10-24
+  symptom: プラグホール点検時にボルト周辺の軽微な滲みを確認。
+  related_maintenance_ids:       # ← ここで maintenance.yml のIDと紐づける！
+    - plug_coil_inspection
+    - tappet_cover_assy_replace
 
 - id: needs_reduce_car_washing
   title: 復職するので洗車頻度を下げなければならない
@@ -36,7 +53,7 @@
   detected_date: 2026-10-17
   symptom: スタンドで給油扉があかない問題発生。給油扉を押したり揺らしたりして何とか開いたがヒンジに注油が必要そうだ。
   related_maintenance_ids:
-
+    - fuel_filler_door_hinge_lubrication
 
 - id: ac_smells_bad_2026
   title: エアコンが臭い
@@ -53,7 +70,7 @@
   detected_date: 2026-02-25
   symptom: 中古車販売店で販売時にソリオのエンジンオイルは5W-30になっていた
   related_maintenance_ids:
-    - fcr062_2025_09
+    - oil_viscosity_change_0W-16
 
 - id: idle_rev_high
   title: アイドリング時の回転数が高い
