@@ -84,7 +84,7 @@ tags:
 
     <div class="col-md-6">
       <div class="card h-100 border-warning">
-        <div class="card-header bg-warning fw-bold">
+        <div class="card-header bg-warning text-dark fw-bold">
           分岐B：規格相当品（メーカー自己申告・非認証）
         </div>
         <div class="card-body">
