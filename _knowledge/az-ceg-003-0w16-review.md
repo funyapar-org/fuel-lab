@@ -3,7 +3,7 @@ layout: default
 title: "AZ CEG-003 0W-16は今も買い？値上げ後の価格と「規格相当」表記・認証オイルとの比較検証"
 nav_title: "AZ CEG-003は今も買い？"
 description: "AZ CEG-003/HYBRID 0W-16の最新価格（5,500円前後）と流通状況、API SQ/GF-7B「相当」表記と公式認証（ドーナツマーク）付きオイルとの違いを論理的に検証します。"
-date: 2026-12-19 06:00:00 +0900
+date: 2026-12-19 00:00:00 +0900
 category: engine-oil
 tags:
   - engine-oil
