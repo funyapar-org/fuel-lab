@@ -30,7 +30,7 @@ description: 0W-16・API SP・GF-6B対応オイルの比較や粘度選び、コ
               </a>
             </h5>
             <p class="card-text text-muted small">
-              AZ CEZ-003とMobil Super 3000を価格と性能面から比較検証。
+              AZ CEG-003/HYBRID 0W-16の最新価格（5,500円前後）と流通状況、API SQ/GF-7B「相当」表記と公式認証（ドーナツマーク）付きオイルとの違いを論理的に検証します。
             </p>
           </div>
         </div>
