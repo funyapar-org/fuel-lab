@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "AZ CEG-003 vs SAKURAワケありエンジンオイル どちらを選ぶべき？価格・規格・燃費を比較"
+title: "【非認証オイル対決】AZ CEG-003 vs SAKURAワケありエンジンオイル 0W-16 比較｜値上げ後の価格・規格・定期便を検証"
 nav_title: "AZ vs SAKURA 0W-16比較"
-description: "AZ CEG-003とSAKURAワケありエンジンオイル（0W-16）の価格・規格・特徴を比較。Amazon価格や定期配送割引、ILSAC GF-6B対応などを分かりやすく整理しました。"
+description: "どちらもAPI公式認証（ドーナツマーク）なしのコスパ全合成油、AZ CEG-003とSAKURAワケありエンジンオイル（0W-16）を2026年12月時点の最新価格・SQ/GF-7B規格表記・Amazon定期おトク便で比較します。"
 category: engine-oil
 tags:
 - engine-oil
@@ -10,50 +10,58 @@ tags:
 - az
 - sakura
 - oil-comparison
-date: 2026-03-05 11:30:00 +0900
+date: 2026-12-19 06:00:00 +0900
 ---
 
 <div class="container my-4">
 
-<h1 class="mb-4">AZ CEG-003 vs SAKURAワケありエンジンオイル<br>どちらを選ぶべき？価格・規格・燃費を比較</h1>
+<div class="d-flex flex-wrap gap-2 mb-2">
+  <span class="badge bg-info text-dark">2026年12月リライト</span>
+  <span class="badge bg-secondary">非認証コスパオイル対決</span>
+</div>
+
+<h1 class="mb-4">【非認証オイル対決】AZ CEG-003 vs SAKURAワケありエンジンオイル<br>どちらを選ぶべき？最新価格・規格・定期便を比較</h1>
 
 <p>
-0W-16エンジンオイルをAmazonで探していると、
-<strong>AZ CEG-003</strong>と<strong>SAKURAワケありエンジンオイル</strong>がよく候補に上がります。
+0W-16のコスパ系エンジンオイルを探していると、必ず候補に挙がるのが<strong>AZ CEG-003（現 CEG-003/HYBRID）</strong>と<strong>SAKURAワケありエンジンオイル</strong>です。
 </p>
 
 <p>
-どちらも価格が近く、どちらも全合成油でAPI SP規格を満たしているため、
-「結局どちらを選べばいいのか？」と迷う方も多いと思います。
+この2つに共通しているのは、どちらも<strong>「100%化学合成油（全合成油）」でありながら、API公式ライセンス（ドーナツマーク）を取得していない“規格相当品（非認証オイル）”</strong>であるという点です。認証コストを省くことで価格を抑えてきた定番のライバル同士と言えます。
 </p>
 
 <p>
-この記事では<strong>0W-16の4L缶</strong>で両者を比較し、
-価格・規格・特徴を整理してみました。
+かつてはどちらも4L・3,000円台前半〜半ばで買えましたが、2026年現在はオイル全体の値上がりに伴い両者とも5,000円台へ突入しました。この記事では<strong>最新の0W-16・4L缶</strong>をベースに、価格・規格表記・買いやすさを比較します。
 </p>
 
-<hr>
+<div class="alert alert-secondary mt-3">
+  <strong>先に前提の共有：</strong>現在は両社とも5,000円台になったため、実は<strong>APIドーナツマーク付きの認証オイル（トヨタ純正 0W-16 や JDA 0W-16 SP/GF-6B など）とも価格差が縮まっています</strong>。それでも私は、Amazon定期おトク便で最安クラスを維持できている<strong>SAKURAワケありエンジンオイル</strong>を現在も愛用しています。
+</div>
 
-<h2 class="mt-4">比較対象のオイル</h2>
+<hr class="my-4">
+
+<h2 class="mt-4">比較対象のオイル（2026年12月時点）</h2>
 
 <div class="row g-4 mt-2">
 
 <div class="col-md-6">
-<div class="card h-100 shadow-sm">
+<div class="card h-100 border-secondary">
 <div class="card-body">
-<h5 class="card-title">AZ CEG-003 エンジンオイル 0W-16</h5>
+<h5 class="card-title fw-bold">AZ CEG-003/HYBRID エンジンオイル 0W-16</h5>
 
 <ul>
-<li>全合成油</li>
-<li>API SP</li>
-<li>ILSAC GF-6B 明記</li>
+<li>100%化学合成油（VHVI / グループIII）</li>
+<li>API SQ / RC <strong>相当</strong>（旧ロットはSP相当）</li>
+<li>ILSAC GF-7B <strong>相当</strong> 明記（旧ロットはGF-6B相当）</li>
+<li>API公式認証：なし（ドーナツマークなし）</li>
 <li>4L缶</li>
 </ul>
 
-<p class="fw-bold">価格：3550円</p>
+<p class="fw-bold mb-1">価格目安：5,500円前後</p>
+<p class="small text-secondary">※Amazonでは時期により在庫切れ・取り扱い停止あり（公式通販・楽天・Yahoo!では流通）</p>
 
 <a href="https://amzn.to/4twAUKW" class="btn btn-primary" target="_blank" rel="nofollow sponsored">
-Amazonで価格を見る
+Amazonで在庫と価格を見る
 </a>
 
 </div>
@@ -61,19 +69,20 @@ Amazonで価格を見る
 </div>
 
 <div class="col-md-6">
-<div class="card h-100 shadow-sm">
+<div class="card h-100 border-secondary">
 <div class="card-body">
-<h5 class="card-title">SAKURA ワケありエンジンオイル 0W-16</h5>
+<h5 class="card-title fw-bold">SAKURA ワケありエンジンオイル 0W-16（無地缶）</h5>
 
 <ul>
-<li>全合成油</li>
-<li>API SP</li>
+<li>100%化学合成油（日本製）</li>
+<li>API SQ <strong>相当</strong>（旧ロットはSP相当）</li>
 <li>ILSAC規格の明記なし</li>
-<li>4L缶</li>
+<li>API公式認証：なし（ドーナツマークなし）</li>
+<li>4L缶（3L缶や4L×2缶セットもあり）</li>
 </ul>
 
-<p class="fw-bold">通常価格：3585円</p>
-<p class="text-success fw-bold">定期配送：3226円（10%OFF）</p>
+<p class="fw-bold mb-1">通常価格目安：5,628円前後</p>
+<p class="text-info fw-bold">定期おトク便：5,346円前後（5〜10%OFF）</p>
 
 <a href="https://amzn.to/4rRBrGj" class="btn btn-primary" target="_blank" rel="nofollow sponsored">
 Amazonで価格を見る
@@ -85,135 +94,123 @@ Amazonで価格を見る
 
 </div>
 
-<hr>
+<hr class="my-4">
 
 <h2 class="mt-4">基本スペック比較</h2>
 
 <div class="table-responsive">
 <table class="table table-bordered align-middle">
-<thead class="table-light">
+<thead>
 <tr>
 <th>項目</th>
-<th>AZ CEG-003</th>
+<th>AZ CEG-003/HYBRID</th>
 <th>SAKURA ワケありエンジンオイル</th>
 </tr>
 </thead>
 <tbody>
 
 <tr>
-<td>粘度</td>
+<td>粘度（SAE）</td>
 <td>0W-16</td>
 <td>0W-16</td>
 </tr>
 
 <tr>
 <td>ベースオイル</td>
-<td>全合成油</td>
-<td>全合成油</td>
+<td>100%化学合成油（VHVI）</td>
+<td>100%化学合成油</td>
 </tr>
 
 <tr>
-<td>API規格</td>
-<td>SP</td>
-<td>SP</td>
+<td>API規格表記</td>
+<td>SQ / RC 相当（自己申告）</td>
+<td>SQ 相当（自己申告）</td>
 </tr>
 
 <tr>
-<td>ILSAC規格</td>
-<td>GF-6B 明記</td>
+<td>ILSAC規格表記</td>
+<td><strong>GF-7B 相当 明記</strong></td>
 <td>明記なし</td>
 </tr>
 
 <tr>
-<td>Amazon価格</td>
-<td>3550円</td>
-<td>3585円</td>
+<td>API公式認証（ドーナツマーク）</td>
+<td>なし</td>
+<td>なし</td>
 </tr>
 
 <tr>
-<td>定期配送</td>
-<td>なし</td>
-<td>あり（10%OFF）</td>
+<td>4L価格目安</td>
+<td>約5,500円</td>
+<td>約5,628円（定期便 約5,346円〜）</td>
+</tr>
+
+<tr>
+<td>Amazon定期おトク便</td>
+<td>なし（在庫も不安定）</td>
+<td><strong>あり（5〜10%OFF）</strong></td>
+</tr>
+
+<tr>
+<td>容量ラインナップ</td>
+<td>1L / 4L / 20L</td>
+<td><strong>3L</strong> / 4L / 4L×2 / 20L</td>
 </tr>
 
 </tbody>
 </table>
 </div>
 
-<hr>
+<hr class="my-4">
 
-<h2 class="mt-4">価格比較</h2>
+<h2 class="mt-4">価格と買いやすさの比較</h2>
 
 <p>
-通常価格だけを見ると、
+2026年2月時点ではどちらも3,500円台でしたが、現在は原材料・輸送コストの上昇により<strong>両者とも5,500円前後</strong>まで値上がりしています。
 </p>
 
 <ul>
-<li>AZ CEG-003：3550円</li>
-<li>SAKURAワケありエンジンオイル：3585円</li>
+<li>AZ CEG-003（4L）：約5,500円（公式・楽天・Yahoo!中心。Amazonは品切れが多い）</li>
+<li>SAKURAワケあり（4L）：通常 約5,628円 → <strong>Amazon定期おトク便で約5,346円前後</strong></li>
 </ul>
 
 <p>
-この場合は<strong>AZの方がわずかに安い</strong>です。
+通常価格だけを見ればほぼ横並びですが、SAKURAは<strong>Amazonでの在庫が安定しており、定期おトク便の割引が効く</strong>ため、実質価格ではSAKURAに軍配が上がります。
 </p>
 
 <p>
-しかしSAKURAは<strong>Amazon定期配送が利用可能</strong>で、
-10%割引が適用されると
+さらにソリオ（K12Cエンジン・オイル交換時約2.7〜2.9L）のようなコンパクトカーであれば、SAKURAに用意されている<strong>3L缶（定期おトク便で約4,358円前後）</strong>を選ぶことで廃油と余りオイルを出さずにコストをさらに圧縮できます。
+</p>
+
+<hr class="my-4">
+
+<h2 class="mt-4">規格の違い（GF-7B明記か、無地缶コストカットか）</h2>
+
+<p>
+両オイルとも最新の<strong>API SQ相当</strong>へとアップデートされていますが、表記の丁寧さには違いがあります。
 </p>
 
 <ul>
-<li>SAKURA定期配送：3226円</li>
+<li><strong>AZ CEG-003：</strong>「ILSAC GF-7B相当」まで明記し、動粘度や粘度指数などのスペックも公開</li>
+<li><strong>SAKURAワケあり：</strong>ペイントなしの無地缶＋ラベル仕様でコストを削り、ILSAC規格の記載はなし</li>
 </ul>
 
 <p>
-となり、<strong>SAKURAの方が安くなります。</strong>
+どちらもAPIの公式ライセンス（ドーナツマーク）を取得していない「メーカー自己申告ベース」のオイルである点は同じですが、<strong>スペック表の透明性やGF-7B明記を重視するならAZ</strong>の方が安心材料は多くなります。
 </p>
 
-<hr>
-
-<h2 class="mt-4">規格の違い</h2>
-
-<p>
-両オイルとも<strong>API SP</strong>を満たしています。
-</p>
-
-<p>
-ただし違いとして、
-</p>
-
-<ul>
-<li>AZ：ILSAC GF-6B 明記</li>
-<li>SAKURA：ILSAC規格の記載なし</li>
-</ul>
-
-<p>
-という点があります。
-</p>
-
-<p>
-GF-6Bは主に<strong>0W-16など超低粘度オイル向けの燃費規格</strong>です。
-</p>
-
-<p>
-ただし車種によっては
-GF-6Bが必須ではないケースも多く、
-GF-5やそれ以前の規格指定の車でも
-SPオイルは基本的に問題なく使用できます。
-</p>
-
-<hr>
+<hr class="my-4">
 
 <h2 class="mt-4">結局どちらを選ぶべき？</h2>
 
 <div class="alert alert-info">
 
-<strong>AZ CEG-003がおすすめな人</strong>
+<strong>AZ CEG-003/HYBRIDがおすすめな人</strong>
 
-<ul>
-<li>GF-6Bを明記したオイルを使いたい</li>
-<li>規格重視で選びたい</li>
-<li>Amazon定期便を使わない</li>
+<ul class="mb-0">
+<li>GF-7B（0W-16専用規格）相当を明記したオイルを使いたい</li>
+<li>動粘度などの公開スペックを確認して選びたい</li>
+<li>楽天・Yahoo!のクーポンや20Lペール缶を活用できる</li>
 </ul>
 
 </div>
@@ -222,34 +219,33 @@ SPオイルは基本的に問題なく使用できます。
 
 <strong>SAKURAワケありエンジンオイルがおすすめな人</strong>
 
-<ul>
-<li>Amazon定期便を利用する</li>
-<li>価格重視</li>
-<li>コスパの良い全合成油を探している</li>
+<ul class="mb-0">
+<li>Amazon定期おトク便で少しでも安く自動購入したい</li>
+<li>3L缶・4L缶など自分の車にちょうどいい容量を選びたい</li>
+<li>無地缶の割り切りを理解したうえで実利を優先したい</li>
 </ul>
 
 </div>
 
-<hr>
+<hr class="my-4">
 
 <h2 class="mt-4">まとめ</h2>
 
 <p>
-両者をまとめると次のようになります。
+非認証コスパオイル対決の結論を整理すると次の通りです。
 </p>
 
 <ul>
-<li>規格の安心感 → <strong>AZ</strong></li>
-<li>定期便での価格 → <strong>SAKURA</strong></li>
+<li>スペック表記の明確さ（GF-7B相当明記） → <strong>AZ CEG-003</strong></li>
+<li>Amazonの在庫安定性・定期便の最安値・3L缶の使い勝手 → <strong>SAKURAワケあり</strong></li>
 </ul>
 
 <p>
-通常価格はほぼ同じですが、
-<strong>定期配送を使うならSAKURAの方が安くなる</strong>のが大きなポイントです。
+現在では同価格帯にAPIドーナツマーク付きの認証オイル（トヨタ純正やJDAなど）も並んできていますが、<strong>「Amazon定期便で手間なく最安値を狙う」</strong>という条件では、今でもSAKURAワケありエンジンオイルが非常に優秀です。
 </p>
 
 <p>
-私は実際にSAKURAワケありエンジンオイルを選んだ理由もまとめています。
+私が実際にSAKURAワケありエンジンオイルを使い続けている理由も詳しくまとめています。
 </p>
 
 <p>
@@ -258,7 +254,7 @@ SPオイルは基本的に問題なく使用できます。
 </a>
 </p>
 
-<hr>
+<hr class="my-4">
 
 <h2 class="mt-4">関連ページ</h2>
 
@@ -267,6 +263,12 @@ SPオイルは基本的に問題なく使用できます。
 <li>
 <a href="{{ site.baseurl }}/solio/why-choose-sakura-oil/">
 なぜソリオにSAKURAワケありエンジンオイルを選んだのか
+</a>
+</li>
+
+<li>
+<a href="{{ site.baseurl }}/knowledge/engine-oil-standards-overview/">
+エンジンオイル規格の役割分担｜公式認証（ドーナツマーク）と規格相当の違いも解説
 </a>
 </li>
 
