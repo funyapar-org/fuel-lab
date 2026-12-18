@@ -46,7 +46,7 @@ tags:
     </div>
   </div>
 
-  <div class="alert alert-warning text-dark mb-4" role="alert">
+  <div class="alert alert-warning mb-4" role="alert">
     <strong>【2026年12月追記】現在の流通と価格について</strong><br>
     2026年2月時点では4Lで約3,500円台でしたが、現在は公式ストア・各モールともに<strong>5,500円前後</strong>へ値上がりしています。また、Amazonでは時期によって品切れ・取り扱い停止になるケースが見られるため、購入時は公式ショップ（az-oil.jp・Yahoo!・楽天など）や他社認証オイルの価格もあわせて確認するのが無難です。
   </div>
