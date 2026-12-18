@@ -26,7 +26,7 @@ description: 0W-16・API SP・GF-6B対応オイルの比較や粘度選び、コ
           <div class="card-body">
             <h5 class="card-title">
               <a href="{{ site.baseurl }}/knowledge/az-ceg-003-0w16-review/" class="text-decoration-none">
-                0W-16 API SP / GF-6B対応オイルのコスパ比較
+                AZ CEG-003 0W-16は今も買い？値上げ後の価格と「規格相当」表記・認証オイルとの比較検証
               </a>
             </h5>
             <p class="card-text text-muted small">
