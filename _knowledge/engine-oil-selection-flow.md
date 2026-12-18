@@ -2,8 +2,8 @@
 layout: default
 title: エンジンオイル選択フローチャート｜規格から逆算する失敗しない選び方
 nav_title: エンジンオイル選択フローチャート
-description: エンジンオイルは「全合成油を選べばOK」ではありません。メーカー指定・SAE粘度・API・ILSACなどの規格から逆算する、失敗しないエンジンオイル選択フローチャートを解説します。
-date: 2026-02-10
+description: エンジンオイルは「全合成油を選べばOK」ではありません。メーカー指定・認証の有無・SAE粘度・API・ILSACなどの規格から逆算する、失敗しないエンジンオイル選択フローチャートを解説します。
+date: 2026-12-19 05:35:00 +0900
 category: engine-oil
 tags:
   - engine-oil
@@ -26,7 +26,7 @@ tags:
 
   <p>
     このページでは、
-    <strong>メーカー指定 → 規格 → 使用条件</strong>
+    <strong>メーカー指定 → 認証の有無 → 規格 → 使用条件</strong>
     という順序で判断する、
     再現性の高いエンジンオイル選択フローを整理します。
   </p>
@@ -45,13 +45,64 @@ tags:
   <div class="alert alert-primary">
     <strong>確認ポイント</strong><br>
     ・指定SAE粘度（例：0W-20、0W-16）<br>
-    ・指定API規格（例：API SP）<br>
-    ・指定ILSAC規格（例：GF-6A / GF-6B）
+    ・指定API規格（例：API SP / SQ）<br>
+    ・指定ILSAC規格（例：GF-6A / GF-6B、GF-7A / GF-7B）
   </div>
 
   <p>
     まずは<strong>取扱説明書またはメーカー公式資料</strong>を基準にします。
     ここを無視すると、以降の判断がすべて崩れます。
+  </p>
+
+  <hr class="my-5">
+
+  <h2>STEP 1.5（分岐）：API公式認証品か、規格相当品（自己申告）かを選ぶ</h2>
+
+  <p>
+    指定規格を確認したら、<strong>「どこまで候補を広げるか」</strong>をここで決めておきます。
+    先に分岐しておくことで、後の粘度・価格比較での手戻りを減らせます。
+  </p>
+
+  <div class="row g-3 mb-4">
+    <div class="col-md-6">
+      <div class="card h-100 border-success">
+        <div class="card-header bg-success fw-bold">
+          分岐A：API公式認証品（ドーナツマークあり）
+        </div>
+        <div class="card-body">
+          <p class="small mb-2">
+            第三者ライセンスの客観的な裏付けを重視するルートです（例：トヨタ純正 0W-16、JDA 0W-16 SP/GF-6B など）。
+          </p>
+          <ul class="small mb-0">
+            <li>保証・整備記録の安心感を最優先したい</li>
+            <li>「相当・適合」という自己申告表記は避けたい</li>
+            <li>→ そのまま <strong>STEP 2</strong> へ</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-6">
+      <div class="card h-100 border-warning">
+        <div class="card-header bg-warning fw-bold">
+          分岐B：規格相当品（メーカー自己申告・非認証）
+        </div>
+        <div class="card-body">
+          <p class="small mb-2">
+            認証コストを抑えたコスパ重視ルートです（例：AZ、SAKURAワケアリオイルなど、ブランドと交換頻度を自己管理）。
+          </p>
+          <ul class="small mb-0">
+            <li>缶の表記を「相当・準拠」と理解したうえで選べる</li>
+            <li>短期サイクル交換やまとめ買いで単価を下げたい</li>
+            <li>→ 納得できるなら <strong>STEP 2</strong> へ（不安なら分岐Aへ戻す）</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <p class="small text-secondary">
+    見分け方は缶の<strong>APIドーナツマーク</strong>の有無です。非認証＝即NGではありませんが、第三者認証の根拠を残したい場合は分岐Aを基準にしてください。
   </p>
 
   <hr class="my-5">
@@ -64,7 +115,7 @@ tags:
     <strong>性能の優劣ではありません</strong>。
   </p>
 
-  <div class="card mb-4">
+  <div class="card mb-4 border-secondary">
     <div class="card-body">
       <ul class="mb-0">
         <li>指定粘度と同一 → 原則OK</li>
@@ -110,11 +161,11 @@ tags:
     国産車・北米向け車両では特に重要になります。
   </p>
 
-  <div class="card mb-4">
+  <div class="card mb-4 border-secondary">
     <div class="card-body">
       <p class="mb-1"><strong>世代順（新 → 旧）</strong></p>
       <ul class="mb-0">
-        <li>GF-6A / GF-6B</li>
+        <li>GF-7A / GF-7B・GF-6A / GF-6B</li>
         <li>GF-5</li>
         <li>GF-4</li>
       </ul>
@@ -122,7 +173,7 @@ tags:
   </div>
 
   <p>
-    <strong>0W-16指定車の場合はGF-6B必須</strong>など、
+    <strong>0W-16指定車の場合はGF-6B（またはGF-7B）必須</strong>など、
     粘度と規格はセットで考える必要があります。
   </p>
 
@@ -158,6 +209,7 @@ tags:
 
   <ol>
     <li>メーカー指定を確認</li>
+    <li><strong>認証品（ドーナツマークあり）か、規格相当品（自己申告）かを選択</strong></li>
     <li>SAE粘度を合わせる</li>
     <li>API規格で最低性能を担保</li>
     <li>ILSAC規格で燃費適合を確認</li>
@@ -167,6 +219,7 @@ tags:
   <p>
     この順序を守るだけで、
     「全合成油なのに合わなかった」
+    「想定していた認証と違った」
     という失敗はほぼ防げます。
   </p>
 
