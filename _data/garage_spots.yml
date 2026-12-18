@@ -20,6 +20,10 @@ engine_zoom:
       top: 55
       left: 7
 
+    - maintenance_id: sllc_refill
+      top: 70
+      left: 75
+
 # Bピラー（タイヤ空気圧・メンテナンスシール）
 b_pillar:
   image: "/assets/img/garage/b-pillar.jpg"
