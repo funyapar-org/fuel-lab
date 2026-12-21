@@ -196,7 +196,7 @@
   type: repair
   performer: diy
   status: done
-  url: ""
+  url: "/solio/diy/fuel/fuel-lid-not-opening-diy-maintenance/"
   summary: "給油扉に手持ちのシリコンスプレーで注油して潤滑したら復活した。"
   note: "施工直後は気持ちいくらいパッカーンと開く。"
 
