@@ -55,6 +55,14 @@
   related_maintenance_ids:
     - fuel_filler_door_hinge_lubrication
 
+- id: is_radiator_cap_faulty
+  title: ラジエーターキャップが故障した？
+  status: resolved
+  detected_date: 2026-10-14
+  symptom: メインタンクのクーラントが毎日微減するのでラジエーターキャップ新品交換が必要かも。
+  related_maintenance_ids:
+    - radiator_cap_replacement
+
 - id: ac_smells_bad_2026
   title: エアコンが臭い
   status: resolved

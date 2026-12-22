@@ -22,7 +22,7 @@ date: 2026-12-15 18:00:00 +0900
         <span class="badge bg-secondary">ソリオ MA26S</span>
         <span class="badge bg-info text-dark">冷却系メンテナンス</span>
       </div>
-      <h1 class="h2 fw-bold mb-2">【DIY】ソリオ MA26S クーラント補充はリザーブタンクだけじゃNG？ラジエーターキャップ・メインタンク確認手順</h1>
+      <h1 class="h2 fw-bold mb-2">【DIY ソリオ MA26S】クーラント補充はリザーブタンクだけじゃNG？ラジエーターキャップ・メインタンク確認手順</h1>
       <p class="text-secondary small mb-3">公開日：2026年12月15日 ／ 作業日：2026年10月13日 ／ 対象車両：スズキ ソリオ（DBA-MA26S）</p>
       <p class="lead fs-6 text-light-emphasis">
         リザーブタンクのクーラントが減っていたのをきっかけに、補充だけでなくラジエーターキャップとメインタンクの確認まで実施した記録です。作業手順や冷間時の注意点、負圧による液面低下で迷走した体験をまとめました。
@@ -209,11 +209,8 @@ date: 2026-12-15 18:00:00 +0900
     <section class="mb-5">
       <h2 class="h4 fw-bold border-bottom border-secondary pb-2 mb-3">関連ページ</h2>
       <div class="list-group">
-        <a href="{{ site.baseurl }}/solio/solio-fuel-economy-log/" class="list-group-item list-group-item-action bg-dark text-light border-secondary">
-          ソリオ（MA26S）実燃費ログ・メンテナンス記録一覧
-        </a>
-        <a href="{{ site.baseurl }}/knowledge/air-conditioner-fuel-economy-impact/" class="list-group-item list-group-item-action bg-dark text-light border-secondary">
-          エアコン・空調稼働と燃費への影響（車の知識）
+        <a href="../2026-radiator-cap-replacement/" class="list-group-item list-group-item-action bg-dark text-light border-secondary">
+          【DIY ソリオ MA26S】ラジエーターキャップ交換手順と交換時期｜適合キャップ・作業時の注意点
         </a>
       </div>
     </section>

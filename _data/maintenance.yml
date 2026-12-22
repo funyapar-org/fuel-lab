@@ -200,14 +200,14 @@
   summary: "給油扉に手持ちのシリコンスプレーで注油して潤滑したら復活した。"
   note: "施工直後は気持ちいくらいパッカーンと開く。"
 
-- id: radiator_cap_change
+- id: radiator_cap_replacement
   date: "2026-10-16"
   title: "ラジエーターキャップ交換"
   category: "冷却系"
   type: periodic
   performer: diy
   status: done
-  url: ""
+  url: "/solio/diy/cooling/2026-radiator-cap-replacement/"
   summary: "メインタンクのクーラントが毎日微減するのでラジエーターキャップ新品交換。"
   note: "後日この微減はメインタンクが冷間時に若干負圧になっていることが原因だったので交換は不要だったことが判明。"
 
@@ -364,3 +364,14 @@
   url: "/solio/diy/fuel/fcr062-effect/"
   summary: "アイドル時の回転数が高く、燃費に悪影響を与えている可能性があるため、燃料添加剤FCR062を添加して改善を狙った。"
   note: "以降エンジンオイル交換時期の手前でFCR062を定期的に添加しエンジン内のカーボン除去を狙う。"
+
+- id: "sllc_replacement_old_owner"
+  date: "2024-08-01"
+  title: "スーパーロングライフクーラント交換（前オーナー）"
+  category: "冷却系"
+  type: periodic
+  performer: shop
+  status: record_only
+  url: ""
+  summary: "前オーナーがSLLCを交換した記録。次回注入日が4年後なので全量交換したものと思われる。"
+  note: ""

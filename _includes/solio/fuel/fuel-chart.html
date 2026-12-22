@@ -147,32 +147,66 @@ function getMaintenanceUrl(item) {
 | 最新給油日・最小日付・最大日付の算出
 |------------------------------------------------------------------
 */
-const latestFuelDate = new Date(
-  Math.max(
-    ...normalizedData.map(p => new Date(p.x).getTime())
-  )
-);
+const normalizedTimes = (normalizedData || [])
+  .map(p => toDateTimestamp(p && p.x))
+  .filter(ts => ts !== null);
 
-const minDate = new Date(normalizedData[0].x);
+const predictionMinTimes = (predictionMinData || [])
+  .map(p => toDateTimestamp(p && p.x))
+  .filter(ts => ts !== null);
 
-let maxTime = Math.max(
-  ...normalizedData.map(p => new Date(p.x).getTime()),
-  ...predictionMaxData.map(p => new Date(p.x).getTime())
-);
+const predictionMaxTimes = (predictionMaxData || [])
+  .map(p => toDateTimestamp(p && p.x))
+  .filter(ts => ts !== null);
 
-(maintenance || []).forEach(m => {
-  const ts = toDateTimestamp(m.date || m.scheduled_date);
-  if (ts !== null) {
-    maxTime = Math.max(maxTime, ts);
-  }
-});
+const maintenanceTimes = (maintenance || [])
+  .map(m => toDateTimestamp(m && (m.date || m.scheduled_date)))
+  .filter(ts => ts !== null);
 
-(issues || []).forEach(issue => {
-  const ts = toDateTimestamp(issue.detected_date);
-  if (ts !== null) {
-    maxTime = Math.max(maxTime, ts);
-  }
-});
+const issueTimes = (issues || [])
+  .map(issue => toDateTimestamp(issue && issue.detected_date))
+  .filter(ts => ts !== null);
+
+const stateStartTimes = Object.values(vehicleStates || {})
+  .map(state => toDateTimestamp(state && state.start))
+  .filter(ts => ts !== null);
+
+const stateEndTimes = Object.values(vehicleStates || {})
+  .map(state => toDateTimestamp(state && state.end))
+  .filter(ts => ts !== null);
+
+const latestFuelTs = normalizedTimes.length
+  ? Math.max(...normalizedTimes)
+  : Date.now();
+const latestFuelDate = new Date(latestFuelTs);
+
+const minCandidates = [
+  ...normalizedTimes,
+  ...predictionMinTimes,
+  ...maintenanceTimes,
+  ...issueTimes,
+  ...stateStartTimes
+];
+
+const fallbackBaseTs = latestFuelTs;
+const minTime = minCandidates.length
+  ? Math.min(...minCandidates)
+  : fallbackBaseTs;
+
+const minDate = new Date(minTime);
+minDate.setDate(minDate.getDate() - 14); // 左端の余白（必要に応じて調整）
+
+const maxCandidates = [
+  ...normalizedTimes,
+  ...predictionMaxTimes,
+  ...maintenanceTimes,
+  ...issueTimes,
+  ...stateEndTimes
+];
+
+const maxTime = maxCandidates.length
+  ? Math.max(...maxCandidates)
+  : fallbackBaseTs;
 
 const futureMaxDate = new Date(maxTime);
 futureMaxDate.setDate(futureMaxDate.getDate() + 30);
@@ -678,17 +712,18 @@ ctx.onmousemove = function(event) {
 */
 window.addEventListener('load', () => {
   const container = document.getElementById('chartScrollContainer');
-  if (!container || !normalizedData.length) return;
+  if (!container || !normalizedTimes.length) return;
 
-  const totalRange = futureMaxDate - minDate;
-  const latestOffset = latestFuelDate - minDate;
-  const totalPixelWidth = container.scrollWidth;
-  const latestPixelPosition = (latestOffset / totalRange) * totalPixelWidth;
+  const xScale = chart.scales && chart.scales.x;
+  const latestPixelPosition = xScale
+    ? xScale.getPixelForValue(latestFuelTs)
+    : ((latestFuelTs - minDate.getTime()) / Math.max(1, futureMaxDate.getTime() - minDate.getTime())) * container.scrollWidth;
+
+  if (Number.isNaN(latestPixelPosition)) return;
 
   let targetScroll = latestPixelPosition - (container.clientWidth / 3);
-  const maxScroll = container.scrollWidth - container.clientWidth;
-  targetScroll = Math.max(0, targetScroll);
-  targetScroll = Math.min(targetScroll, maxScroll);
+  const maxScroll = Math.max(0, container.scrollWidth - container.clientWidth);
+  targetScroll = Math.max(0, Math.min(targetScroll, maxScroll));
 
   container.scrollLeft = targetScroll;
 });

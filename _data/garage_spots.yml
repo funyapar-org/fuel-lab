@@ -21,8 +21,16 @@ engine_zoom:
       left: 7
 
     - maintenance_id: sllc_refill
-      top: 70
-      left: 75
+      top: 75
+      left: 35
+
+    - maintenance_id: sllc_replacement_old_owner
+      top: 75
+      left: 30
+
+    - maintenance_id: radiator_cap_replacement
+      top: 72
+      left: 70
 
 # Bピラー（タイヤ空気圧・メンテナンスシール）
 b_pillar:
