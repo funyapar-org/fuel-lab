@@ -111,9 +111,11 @@
   type: periodic
   performer: diy
   status: done
+  fuel_roadmap: true
+  fuel_impact: low
   url: ""
   summary: "洗車頻度を下げるため3層構造のコーティングの1層目のDIYDetailグラフェンコーティングを施工。"
-  note: "1時間は水濡れ厳禁。完全硬化まで7日間待つ。"
+  note: "実は還元酸化グラフェンの帯電防止効果由来の燃費向上も狙っているが効果は体感できないほど小さいと思われる。"
 
 - id: anti_rust_painting_for_wheels
   date: "2026-11-12"
