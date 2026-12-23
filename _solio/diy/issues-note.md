@@ -8,7 +8,7 @@ tags:
   - issues
   - maintenance
   - solio-ma26s
-date: 2026-12-23 12:22:00 +0900
+date: 2026-12-23 12:00:00 +0900
 ---
 
 {% assign sorted_issues = site.data.issues | sort: "detected_date" | reverse %}
