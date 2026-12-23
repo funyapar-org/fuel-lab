@@ -27,44 +27,28 @@ date: 2026-12-02 05:50:00 +0900
 
     <div class="list-group-item bg-dark text-light border-secondary py-3 maintenance-item"
          data-performer="{{ item.performer }}">
-      <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-1">
-        <div class="d-flex flex-wrap align-items-center gap-2">
-          <!-- 日付 -->
-          <time class="font-monospace text-secondary small">{{ item.date }}</time>
+      <div class="d-flex flex-wrap align-items-center gap-2 mb-1">
+        <!-- 日付 -->
+        <time class="font-monospace text-secondary small">{{ item.date }}</time>
 
-          <!-- 未来の予定バッジ -->
-          {% if is_future %}
-            <span class="badge bg-primary">実施予定</span>
-          {% endif %}
+        <!-- 未来の予定バッジ -->
+        {% if is_future %}
+          <span class="badge bg-primary">実施予定</span>
+        {% endif %}
 
-          <!-- DIY / ディーラー区分バッジ -->
-          {% if item.performer == "diy" %}
-            <span class="badge bg-info text-dark">DIY</span>
-          {% elsif item.performer == "shop" %}
-            <span class="badge bg-warning text-dark">ショップ</span>
-          {% else %}
-            <span class="badge bg-secondary">{{ item.performer }}</span>
-          {% endif %}
+        <!-- DIY / ディーラー区分バッジ -->
+        {% if item.performer == "diy" %}
+          <span class="badge bg-info text-dark">DIY</span>
+        {% elsif item.performer == "shop" %}
+          <span class="badge bg-warning text-dark">ショップ</span>
+        {% else %}
+          <span class="badge bg-secondary">{{ item.performer }}</span>
+        {% endif %}
 
-          <!-- カテゴリー -->
-          {% if item.category %}
-            <span class="badge border border-secondary text-light fw-normal">{{ item.category }}</span>
-          {% endif %}
-        </div>
-
-        <!-- 記事リンク / Coming Soon / リンクなし -->
-        <div>
-          {% if item.status == "done" and item.url != "" and item.url != nil %}
-            <a href="{{ item.url | relative_url }}" class="btn btn-sm btn-outline-primary">
-              関連記事を見る ＞
-            </a>
-          {% elsif item.status == "done" %}
-            <span class="badge bg-secondary bg-opacity-50 text-light border border-secondary px-2 py-1">
-              Coming Soon
-            </span>
-          {% endif %}
-          <!-- status == "record_only" の場合は何も出力しない（リンクなし） -->
-        </div>
+        <!-- カテゴリー -->
+        {% if item.category %}
+          <span class="badge border border-secondary text-light fw-normal">{{ item.category }}</span>
+        {% endif %}
       </div>
 
       <h5 class="mb-1 fs-6 fw-bold">{{ item.title }}</h5>
@@ -74,10 +58,26 @@ date: 2026-12-02 05:50:00 +0900
       {% endif %}
 
       {% if item.note and item.note != "" %}
-        <p class="mb-0 small text-secondary">
+        <p class="mb-2 small text-secondary">
           <span class="text-info">メモ：</span>{{ item.note }}
         </p>
       {% endif %}
+
+      <!-- 記事リンク / Coming Soon / リンクなし（メモの下に配置） -->
+      {% if item.status == "done" and item.url != "" and item.url != nil %}
+        <div class="mt-2">
+          <a href="{{ item.url | relative_url }}" class="btn btn-sm btn-outline-primary">
+            関連記事を見る ＞
+          </a>
+        </div>
+      {% elsif item.status == "done" %}
+        <div class="mt-2">
+          <span class="badge bg-secondary bg-opacity-50 text-light border border-secondary px-2 py-1">
+            Coming Soon
+          </span>
+        </div>
+      {% endif %}
+      <!-- status == "record_only" の場合は何も出力しない（リンクなし） -->
     </div>
   {% endfor %}
 </div>
