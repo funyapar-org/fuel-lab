@@ -52,6 +52,8 @@
   type: costom
   performer: "shop"
   status: "planned"
+  fuel_roadmap: true
+  fuel_impact: high
   url: "/solio/fuel-optimization-by-tire/"
   summary: "ヴァレットアンクレイの軽量ホイールとAE-01Fのタイヤのセットに交換し燃費向上を狙う。"
   note: "タイヤショップで交換かDIYで交換かは未定。"
@@ -63,6 +65,8 @@
   type: periodic
   performer: diy
   status: "planned"
+  fuel_roadmap: true
+  fuel_impact: medium
   url: ""
   summary: "スズキ純正CVTフルードグリーン2を使用した上抜き方式での部分交換予定。"
   note: "スズキ純正CVTフルードグリーン2が売り切れで入手困難なため、入荷次第作業予定。"
@@ -185,6 +189,8 @@
   type: periodic
   performer: diy
   status: done
+  fuel_roadmap: true
+  fuel_impact: high
   url: "/solio/diy/intake/air-cleaner-filter-replacement/"
   summary: "エアクリーナーフィルターを新品に交換したら燃費が向上した。"
   note: "古いフィルターは新車時から交換されていなかったのかもしれない。"
@@ -240,9 +246,11 @@
   type: periodic
   performer: diy
   status: done
+  fuel_roadmap: true
+  fuel_impact: low
   url: ""
   summary: "エアコン添加剤を使用しエアコンの効きを上げ燃費向上を狙う"
-  note: ""
+  note: "マニュアルエアコンのため、冷えすぎによるA/Cオフ頻度が増えてコンプレッサー稼働時間が短縮される見込み"
 
 - id: ac_filter_change_2026
   date: "2026-07-30"
@@ -251,6 +259,8 @@
   type: periodic
   performer: diy
   status: done
+  fuel_roadmap: true
+  fuel_impact: low
   url: ""
   summary: "エアコンフィルター交換を行い臭いの解消とエアコンの効きやすさを上げる"
   note: "Amazonで互換フィルタ1個当たり839円(税込)"
@@ -262,6 +272,8 @@
   type: periodic
   performer: diy
   status: done
+  fuel_roadmap: true
+  fuel_impact: low
   url: ""
   summary: "エアコンフィルター交換を行い臭いの解消とエアコンの効きやすさを上げる"
   note: "Amazonでエバポレーター洗浄剤1本2118円(税込)"
@@ -273,6 +285,8 @@
   type: costom
   performer: diy
   status: done
+  fuel_roadmap: true
+  fuel_impact: medium
   url: "/solio/tire-pressure-rabbit-hole/"
   summary: "タイヤ空気圧をスタンドで調整する際に規定値で調整していたが、温間時なので冷間時は規定値以下になっていた。"
   note: ""
@@ -295,6 +309,8 @@
   type: periodic
   performer: shop
   status: done
+  fuel_roadmap: true
+  fuel_impact: high
   url: "/solio/solio-oil-viscosity-fuel-economy/"
   summary: "燃費向上を狙い、エンジンオイルの粘度を5W-30から0W-16に変更。フィルターも交換。"
   note: "効果を確かめる前に気温が上がりエアコン使用による燃費低下でよく分からなくなった。低温時の柔らかさも変わるので冬の燃費低下率もマシになる見込み。"
@@ -317,6 +333,8 @@
   type: costom
   performer: diy
   status: done
+  fuel_roadmap: true
+  fuel_impact: low
   url: ""
   summary: "遮熱性を高め、エアコン使用率を下げることで燃費向上を狙う。"
   note: "IR反射率が55%、吸収率30%という性能のフィルムを施工。"
@@ -328,6 +346,8 @@
   type: costom
   performer: diy
   status: done
+  fuel_roadmap: true
+  fuel_impact: low
   url: "/solio/diy/aircon/front-side-tint/"
   summary: "遮熱性を高め、エアコン使用率を下げることで燃費向上を狙う。"
   note: "可視光透過率89%でありながら赤外線カット率88%のフィルムを施工。"
@@ -339,6 +359,8 @@
   type: periodic
   performer: diy
   status: record_only
+  fuel_roadmap: true
+  fuel_impact: low
   url: ""
   summary: "FCR062によって取れた汚れはエンジンオイルを汚すのでエンジンオイル交換前に行うのがベスト。"
   note: ""
@@ -350,6 +372,8 @@
   type: periodic
   performer: diy
   status: done
+  fuel_roadmap: true
+  fuel_impact: medium
   url: "/solio/diy/intake/solio-throttle-body-cleaning/"
   summary: "アクセル応答性向上と燃費向上を狙った。"
   note: "スロットルバタフライはFCR062で奇麗にならないので定期的に分解して清掃すると性能低下を避けられる。"
@@ -361,6 +385,8 @@
   type: repair
   performer: diy
   status: done
+  fuel_roadmap: true
+  fuel_impact: medium
   url: "/solio/diy/fuel/fcr062-effect/"
   summary: "アイドル時の回転数が高く、燃費に悪影響を与えている可能性があるため、燃料添加剤FCR062を添加して改善を狙った。"
   note: "以降エンジンオイル交換時期の手前でFCR062を定期的に添加しエンジン内のカーボン除去を狙う。"
