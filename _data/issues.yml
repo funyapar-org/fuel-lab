@@ -76,6 +76,8 @@
   title: エンジンオイルが0W-16ではなく5W-30になっていた
   status: resolved
   detected_date: 2026-02-25
+  fuel_roadmap: true
+  fuel_impact: medium
   symptom: 中古車販売店で販売時にソリオのエンジンオイルは5W-30になっていた
   related_maintenance_ids:
     - oil_viscosity_change_0W-16
@@ -84,6 +86,8 @@
   title: アイドリング時の回転数が高い
   status: resolved             
   detected_date: 2025-09-20
+  fuel_roadmap: true
+  fuel_impact: medium
   symptom: 暖気後のアイドリング時の回転数が規定よりも400RPMも高く異常燃焼している可能性が高い。
   related_maintenance_ids:
     - fcr062_2025_09
