@@ -57,7 +57,7 @@ is_project_top: true
         <div class="card-body">
           <div class="small text-secondary">ロードマップ対象件数</div>
           <div class="fs-4 fw-bold text-warning" id="kpi-item-count">0 件</div>
-          <div class="small text-secondary">maintenance + issues</div>
+          <div class="small text-secondary">整備記録 + 発生した問題</div>
         </div>
       </div>
     </div>
