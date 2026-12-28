@@ -345,6 +345,7 @@ tags:
   <section class="my-5">
     <h2 class="fw-semibold">関連ページ</h2>
     <ul class="mt-3">
+      <li><a href="{{ site.baseurl }}/solio/valette-ankray-weight-review/">ヴァレットアンクレイ重量実測4.335kgレビュー</a></li>
       <li><a href="{{ site.baseurl }}/knowledge/tire-wheel/">タイヤとホイールで燃費は変わる？</a></li>
       <li><a href="{{ site.baseurl }}/knowledge/tire-and-fuel-economy/">タイヤサイズと燃費・維持費の関係</a></li>
       <li><a href="{{ site.baseurl }}/knowledge/aaa-label-truth/">AAAラベリングは本当に燃費が良いのか</a></li>
