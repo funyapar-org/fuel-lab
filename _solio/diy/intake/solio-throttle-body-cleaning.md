@@ -182,7 +182,7 @@ tags:
         コスパが良く、スロットル内部のコーティングを傷めにくいため、  
         ウエスにしみ込ませて拭き取る方法なら安心して使えます。
       </p>
-      <a href="https://amzn.to/45bztqX"
+      <a href="https://www.amazon.co.jp/STRAIGHT-%E3%82%B9%E3%83%88%E3%83%AC%E3%83%BC%E3%83%88-%E3%82%B9%E3%83%AD%E3%83%83%E3%83%88%E3%83%AB%E3%83%90%E3%83%AB%E3%83%96%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%8A%E3%83%BC-180ml-36-064/dp/B0DZNV9S34?crid=I05J7433R201&dib=eyJ2IjoiMSJ9.OIgSPbl4B8KGP_Ec3jQMxlmMCvi8FyZT1VvSKAMe0YvaiU1To0d6VdAxFE9Axs-nbbwMPsipGRLqx3UqNwYoqNBjaJR0OQqq8ZcesusUYDG4k8FWBeeHSoRa11zTRdAdV5fvtsuPO1No2osst3JdvqOS3g8SUEDTXryzjZnRJZRn02AX60snxnqPRq4P9vESX8Nc6ys_XBwHtJ8yTtIzHmCquo0QG6gWJ_KOVhOCUJw78NnXZ9Br4ZHR_cIgsPtqPtYc3DNsqj33HCFTa0XI6Of5WnlwMbqXu1VcgE7QjoA.sZPOwFZ1xiDhw869wmHD1Cj-daaLLOVD9OhoN628V8g&dib_tag=se&keywords=%E3%82%B9%E3%83%AD%E3%83%83%E3%83%88%E3%83%AB%E3%83%90%E3%83%AB%E3%83%96%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%8A%E3%83%BC&qid=1768363251&sprefix=%E3%82%B9%E3%83%AD%E3%83%83%E3%83%88%E3%83%AB%E3%83%90%E3%83%AB%E3%83%96%2Caps%2C196&sr=8-2&linkCode=ll2&tag=funyapar0d-22&linkId=f120591337fb77480a1e834eebe14040&ref_=as_li_ss_tl"
          class="btn btn-outline-primary"
          target="_blank" rel="nofollow">
         商品ページを見る

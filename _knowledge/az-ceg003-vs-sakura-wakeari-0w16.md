@@ -60,7 +60,7 @@ date: 2026-12-19 06:00:00 +0900
 <p class="fw-bold mb-1">価格目安：5,500円前後</p>
 <p class="small text-secondary">※Amazonでは時期により在庫切れ・取り扱い停止あり（公式通販・楽天・Yahoo!では流通）</p>
 
-<a href="https://amzn.to/4twAUKW" class="btn btn-primary" target="_blank" rel="nofollow sponsored">
+<a href="https://www.amazon.co.jp/dp/B0DPX3XRJT?&linkCode=ll2&tag=funyapar0d-22&linkId=5edbba9f940a23d7db4db810fa9d3e01&ref_=as_li_ss_tl" class="btn btn-primary" target="_blank" rel="nofollow sponsored">
 Amazonで在庫と価格を見る
 </a>
 
@@ -84,7 +84,7 @@ Amazonで在庫と価格を見る
 <p class="fw-bold mb-1">通常価格目安：5,346〜5,628円前後</p>
 <p class="text-info fw-bold">定期おトク便：4,811円（10〜15%OFF適用時）</p>
 
-<a href="https://amzn.to/4rRBrGj" class="btn btn-primary" target="_blank" rel="nofollow sponsored">
+<a href="https://www.amazon.co.jp/dp/B0B4S8YQ34?th=1&linkCode=ll2&tag=funyapar0d-22&linkId=8cea35e41e29a15cb2cdb6c9fa4be323&ref_=as_li_ss_tl" class="btn btn-primary" target="_blank" rel="nofollow sponsored">
 Amazonで価格を見る
 </a>
 

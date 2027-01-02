@@ -206,7 +206,7 @@ tags:
     <div class="alert alert-info mt-4">
       <strong>今回選定したタイヤ</strong><br>
       ヨコハマ BluEarth AE-01F（165/70R14）<br>
-      <a href="https://amzn.to/48BazCS" target="_blank" rel="noopener sponsored">Amazonで価格を見る</a>
+      <a href="https://www.amazon.co.jp/dp/B00IRRAW7Y?&linkCode=ll2&tag=funyapar0d-22&linkId=2b0c18763eeebf57df909ff058e067a9&ref_=as_li_ss_tl" target="_blank" rel="noopener sponsored">Amazonで価格を見る</a>
     </div>
   </section>
 
@@ -282,7 +282,7 @@ tags:
     <div class="alert alert-info mt-4">
       <strong>今回選定したホイール</strong><br>
       ホットスタッフ ヴァレットアンクレイ（14インチ 4.5J +45）<br>
-      <a href="https://amzn.to/4g9DCC2" target="_blank" rel="noopener sponsored">Amazonで価格を見る</a>
+      <a href="https://www.amazon.co.jp/%E3%80%90%E3%83%9B%E3%82%A4%E3%83%BC%E3%83%AB%E3%81%AE%E3%81%BF-4%E6%9C%AC%E3%82%BB%E3%83%83%E3%83%88%E3%80%91%E3%83%B4%E3%82%A1%E3%83%AC%E3%83%83%E3%83%88-%E3%82%A2%E3%83%B3%E3%82%AF%E3%83%AC%E3%82%A4-%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%83%9D%E3%83%AA%E3%83%83%E3%82%B7%E3%83%A5-4H-100/dp/B0CKHLQ2PM?__mk_ja_JP=%E3%82%AB%E3%82%BF%E3%82%AB%E3%83%8A&crid=19W4TO6SNDKM2&dib=eyJ2IjoiMSJ9.2ZER5cH3Rhr3ufzFc6Niw24Rby5kz8nqORo2pf_jndLpHu9r062-Lr2xhGpq2rUGIaCNc5gwa1zk58ePeWC2BwT8J-mKtjOgNsWXwN0lvwIEuVP1fSr0HJKthaSRLF5U2B6uVTwMnIdlnOqoJAP2OQzdClI7gAFipgU_pnR0gyimQCq41UCNJdoR5ESyfWbjrhEMYaccjdhgVgdTQlD4TXD2TNAFdbyKuGh_uwoTUrmRlYjGQLivolPJbmfGcsiMxu_Nhd85r4yKTB5r-vBDyqbSPVrjfX99NSJIGQW7p9E.R1yJJwK9Cq9t_DsPTJiC6WpyK3XmkkSppEkzKGVQ5nA&dib_tag=se&keywords=%E3%83%B4%E3%82%A1%E3%83%AC%E3%83%83%E3%83%88%2B%E3%82%A2%E3%83%B3%E3%82%AF%E3%83%AC%E3%82%A4%2B14%E3%82%A4%E3%83%B3%E3%83%81&qid=1782547614&sprefix=%E3%83%B4%E3%82%A1%E3%83%AC%E3%83%83%E3%83%88%2B%E3%82%A2%E3%83%B3%E3%82%AF%E3%83%AC%E3%82%A4%2B14%E3%82%A4%E3%83%B3%E3%83%81%2Caps%2C267&sr=8-1&th=1&linkCode=ll2&tag=funyapar0d-22&linkId=13ba82d62fe66cc4b91ebd602d7e10da&ref_=as_li_ss_tl" target="_blank" rel="noopener sponsored">Amazonで価格を見る</a>
     </div>
 
     <p class="mt-3">
@@ -335,7 +335,8 @@ tags:
     <h2 class="fw-semibold">実際に交換した結果を後日公開予定</h2>
 
     <p class="mt-3">
-      現在のタイヤがまだ使えそうなので少々間が空きますが、実際に交換した後の燃費改善結果を公開予定です。
+      現在のタイヤがまだ使えそうなので少々間が空きますが、実際に交換した後の燃費改善結果を公開予定です。<br>
+      ちなみにもう購入して「<a href="{{ site.baseurl }}/solio/valette-ankray-weight-review/">ヴァレットアンクレイ重量実測4.335kgレビュー</a>」を公開中です。
     </p>
   </section>
 

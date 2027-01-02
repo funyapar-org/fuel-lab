@@ -33,13 +33,13 @@ tags:
         しかも表記は<strong>「API SQ/RC・ILSAC GF-7B 相当」</strong>であり、APIの公式ライセンス（ドーナツマーク）取得オイルではありません。現在の価格と規格を踏まえ、今あえて選ぶ価値があるのかを整理します。
       </p>
       <div class="d-grid gap-2 d-md-flex">
-        <a class="btn btn-primary" href="https://amzn.to/4twAUKW" target="_blank" rel="noopener sponsored">
+        <a class="btn btn-primary" href="https://www.amazon.co.jp/dp/B0DPX3XRJT?&linkCode=ll2&tag=funyapar0d-22&linkId=c15c274661f6ceadadc7228c28bc69a1&ref_=as_li_ss_tl" target="_blank" rel="noopener sponsored">
           Amazonで4Lの在庫を確認する
         </a>
-        <a class="btn btn-outline-light" href="https://amzn.to/4kzgCwv" target="_blank" rel="noopener sponsored">
+        <a class="btn btn-outline-light" href="https://www.amazon.co.jp/dp/B0DPX2HWDL?&linkCode=ll2&tag=funyapar0d-22&linkId=a7a723bce1d57338e022db0ff666bb36&ref_=as_li_ss_tl" target="_blank" rel="noopener sponsored">
           1Lを見る
         </a>
-        <a class="btn btn-outline-light" href="https://amzn.to/4amBMsV" target="_blank" rel="noopener sponsored">
+        <a class="btn btn-outline-light" href="https://www.amazon.co.jp/dp/B0DPX4JD6Q?&linkCode=ll2&tag=funyapar0d-22&linkId=7efb54738f4bdda8303166a2127d7ee4&ref_=as_li_ss_tl" target="_blank" rel="noopener sponsored">
           20Lを見る
         </a>
       </div>
@@ -198,13 +198,13 @@ tags:
   </div>
 
   <div class="d-grid gap-2 d-md-flex mt-4">
-    <a class="btn btn-primary" href="https://amzn.to/4twAUKW" target="_blank" rel="noopener sponsored">
+    <a class="btn btn-primary" href="https://www.amazon.co.jp/dp/B0DPX3XRJT?&linkCode=ll2&tag=funyapar0d-22&linkId=c15c274661f6ceadadc7228c28bc69a1&ref_=as_li_ss_tl" target="_blank" rel="noopener sponsored">
       AZ CEG-003 4Lの在庫を見る
     </a>
-    <a class="btn btn-outline-light" href="https://amzn.to/4kzgCwv" target="_blank" rel="noopener sponsored">
+    <a class="btn btn-outline-light" href="https://www.amazon.co.jp/dp/B0DPX2HWDL?&linkCode=ll2&tag=funyapar0d-22&linkId=a7a723bce1d57338e022db0ff666bb36&ref_=as_li_ss_tl" target="_blank" rel="noopener sponsored">
       1Lを見る
     </a>
-    <a class="btn btn-outline-light" href="https://amzn.to/4amBMsV" target="_blank" rel="noopener sponsored">
+    <a class="btn btn-outline-light" href="https://www.amazon.co.jp/dp/B0DPX4JD6Q?&linkCode=ll2&tag=funyapar0d-22&linkId=7efb54738f4bdda8303166a2127d7ee4&ref_=as_li_ss_tl" target="_blank" rel="noopener sponsored">
       20Lを見る
     </a>
   </div>

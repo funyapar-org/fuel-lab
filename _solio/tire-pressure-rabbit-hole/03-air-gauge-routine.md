@@ -26,7 +26,7 @@ date: 2026-07-17 22:20:11 +0900
       <!-- セクション1：エアゲージ着弾と実測 -->
       <h2 class="pb-2 mb-4 border-bottom fs-3 text-body-emphasis">エアゲージで実測！前後の減り方が違う！？</h2>
       <p>
-        ネットで注文した<a href="https://amzn.to/4hg3L2z" target="_blank" rel="noopener noreferrer" class="text-info text-decoration-none border-bottom border-info">amon（エーモン）のエアゲージ</a>が届いた翌朝。私は家族の誰よりも早く起き、ワクワクしながらソリオのタイヤ空気圧を測りに駐車場へ向かいました。
+        ネットで注文した<a href="https://www.amazon.co.jp/%E3%80%90%E8%B2%A9%E5%A3%B2%E3%83%AB%E3%83%BC%E3%83%88%E9%99%90%E5%AE%9A%E5%93%81%E3%80%91%E3%82%A8%E3%83%BC%E3%83%A2%E3%83%B3-amon-%E3%82%BF%E3%82%A4%E3%83%A4%E7%A9%BA%E6%B0%97%E5%9C%A7%E3%81%AE%E6%97%A5%E5%B8%B8%E7%82%B9%E6%A4%9C%E3%81%AB-%E6%9C%80%E5%A4%A7%E6%B8%AC%E5%AE%9A%E5%80%A4500kPa-4978/dp/B07X7T5MQX?__mk_ja_JP=%E3%82%AB%E3%82%BF%E3%82%AB%E3%83%8A&crid=2XHX1KG1VPAU8&dib=eyJ2IjoiMSJ9.ZEHcvHuNtT8hb9C8MoitLE0WGJpmWkCxVcppIXPb3n1xiJej5izTCHhaKaUeA4TyENQj18DGiTGT73o34B-1jZnnZY4u5NcZzXaPvoxRi319-jh4ARXgShsjKEgcnkhcFN072FeM19_jJJbF-XdZ48r_GUGs6xEU5OS5UX6l4ocVT5HW_m7DjDtjVSvKzFT8WxE73TIYVXweNCuZUWrRF3-KfUgWXNqSdmsU62rkHG4ax-XQFkL0-UB3nSryCAPKCf4JLCztFSuRwB-cxC9ZyqQ_De_Zb4AVbUP8pwsf_KY.etcc3Z7HHlq3V0xLV1x_2bj5bj-zrIw-nlW-togNCMQ&dib_tag=se&keywords=%E3%82%A8%E3%82%A2%E3%82%B2%E3%83%BC%E3%82%B8&qid=1784170264&sprefix=%E3%82%A8%E3%82%A2%E3%82%B2%E3%83%BC%E3%82%B8%2Caps%2C249&sr=8-8&th=1&linkCode=ll2&tag=funyapar0d-22&linkId=7c4046ae872b04bd627764825b7b6598&ref_=as_li_ss_tl" target="_blank" rel="noopener noreferrer" class="text-info text-decoration-none border-bottom border-info">amon（エーモン）のエアゲージ</a>が届いた翌朝。私は家族の誰よりも早く起き、ワクワクしながらソリオのタイヤ空気圧を測りに駐車場へ向かいました。
       </p>
       <p>
         前日、ガソリンスタンド（温間時）で<strong>【前 280kPa / 後 250kPa】</strong>に合わせたタイヤ。一晩置いて完全に冷え切った状態（冷間時）で測ってみると……。

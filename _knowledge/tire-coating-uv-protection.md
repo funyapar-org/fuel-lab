@@ -120,7 +120,21 @@ date: 2026-04-15 03:00:00 +0900
 
   <hr>
 
-  <h2 class="mt-4">おすすめ：タイヤコーティング+R</h2>
+  <h2 class="mt-4">おすすめ1：303 Aerospace Protectant</h2>
+
+  <div class="card my-4 shadow-sm">
+    <div class="card-body">
+      <h5 class="card-title">303 Products Aerospace Protectant（3.79L）</h5>
+      <p class="card-text">
+        ビニール・ゴム・プラスチック製品などを紫外線劣化から守る水性の保護剤。タイヤや未塗装樹脂の艶出しに使用できることを公式が明言しています。耐久力は1か月以上。タイヤ専用のコーティング剤ではないためタイヤに与える艶感は少なめです。私はあらかじめクロスにしみこませた状態で洗車場に持ち込みタイヤに塗り込むという使用方法で時短を狙っている。
+      </p>
+      <a href="https://www.amazon.co.jp/303-Products-30370-Protectant-%E3%82%A8%E3%82%A2%E3%83%AD%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B9-%E3%83%97%E3%83%AD%E3%83%86%E3%82%AF%E3%82%BF%E3%83%B3%E3%83%88-3-79L/dp/B0000AY1W1?__mk_ja_JP=%E3%82%AB%E3%82%BF%E3%82%AB%E3%83%8A&crid=2UFIS8R0QY7D9&dib=eyJ2IjoiMSJ9.ixem-D7ahGRMciF9e-w7269PTTnLeCqqdcejtj_5AV_6-n4gOWRrp6dtbAp5IFp_JraCC-6tV1UgOYR3sc6WN2OFUkuwRiARtOuuz7ETWbfef84BqpCap3WCy8cRUs9P0qUMH5QErFlAqXHf42WTx7HHyVWkMod1tH-x-6hCCJkdB_B-6DnujrJc5y4_7K7paQEFnMcPU2EpecD0FEvZXq6eD0nehz5gmovnqC6i1jRw0OQEQqalDXEwBkIASqFoWoab-S9viU3P8EE3VpSi-J1thaEhDG7sfylFNy1kMD4.r7EU9N5jV7E357afBw9ylXrEDDybKYebS58rME2MzlE&dib_tag=se&keywords=303%2BAerospace%2BProtectant&qid=1798901585&s=automotive&sprefix=303%2Baerospace%2Bprotectant%2Cautomotive%2C189&sr=1-1&th=1&linkCode=ll2&tag=funyapar0d-22&linkId=50e87852bf895ba9fdeaecfa576f7cce&ref_=as_li_ss_tl" target="_blank" class="btn btn-primary">
+        Amazonで見る
+      </a>
+    </div>
+  </div>
+
+  <h2 class="mt-4">おすすめ2：タイヤコーティング+R</h2>
 
   <div class="card my-4 shadow-sm">
     <div class="card-body">
@@ -128,17 +142,20 @@ date: 2026-04-15 03:00:00 +0900
       <p class="card-text">
         ポリマー皮膜でタイヤ表面を保護するコーティングタイプ。
         紫外線・酸化を抑制し、ひび割れの進行を遅らせる実用性重視のモデルです。
+        1回あたりの消費量とコストを計算した結果、現在は「303 Aerospace Protectant」を使用しています。
       </p>
-      <a href="https://amzn.to/4cGskmB" target="_blank" class="btn btn-primary">
+      <a href="https://www.amazon.co.jp/dp/B00EXL39WS?&linkCode=ll2&tag=funyapar0d-22&linkId=1ed228c57ab2c6469a16234617c8fcc8&ref_=as_li_ss_tl" target="_blank" class="btn btn-primary">
         Amazonで見る
       </a>
     </div>
   </div>
 
+  <h3 class="mt-4">おすすめのコーティング剤に共通するおすすめポイント</h3>
+
   <ul>
     <li>月1回程度の施工でOK</li>
     <li>自然なツヤで見た目も向上</li>
-    <li>サイドウォール中心に施工するだけ</li>
+    <li>サイドウォールとショルダーに施工するだけ</li>
   </ul>
 
   <hr>

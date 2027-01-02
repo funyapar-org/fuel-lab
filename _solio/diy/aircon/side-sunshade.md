@@ -72,7 +72,7 @@ date: 2026-09-08T10:00:00+09:00
     <h3 class="h4 text-light mt-4 mb-3">試作2号：AZラバーペイント（メタリックシルバー）で塗装！</h3>
     <p class="text-light" style="line-height: 1.8;">
       折り畳み性能と耐久性を両立させるため、次に<strong>黒色メッシュ生地をメタリックシルバー色に塗装する</strong>ことにしました。<br>
-      AIと最適な塗装方法を相談し、折り畳んでも塗装面が剥がれないよう、ラバーのように柔軟性を保つことができる<a href="https://amzn.to/3UJgy4n" target="_blank" rel="noopener noreferrer" class="text-info fw-bold">AZ社製 ラバーペイント ZEQUE RP-82 メタリックシルバー</a>を選択しました。
+      AIと最適な塗装方法を相談し、折り畳んでも塗装面が剥がれないよう、ラバーのように柔軟性を保つことができる<a href="https://www.amazon.co.jp/dp/B071SM7MFX?th=1&linkCode=ll2&tag=funyapar0d-22&linkId=2bcc2a1787fefe12b83bbcc2894ec9b0&ref_=as_li_ss_tl" target="_blank" rel="noopener noreferrer" class="text-info fw-bold">AZ社製 ラバーペイント ZEQUE RP-82 メタリックシルバー</a>を選択しました。
     </p>
 
     <div class="row my-4 align-items-center">

@@ -41,7 +41,7 @@ date: 2026-08-17 13:09:16 +0900
           </p>
         </div>
         <div class="card-footer bg-transparent border-top-0">
-          <a href="https://amzn.to/4qmJPOa" target="_blank" rel="noopener noreferrer" class="btn btn-outline-info btn-sm">Amazonで詳細を見る</a>
+          <a href="https://www.amazon.co.jp/dp/B07RTJKMLS?th=1&linkCode=ll2&tag=funyapar0d-22&linkId=9460f698cc5086e281b50912a0b2fb69&ref_=as_li_ss_tl" target="_blank" rel="noopener noreferrer" class="btn btn-outline-info btn-sm">Amazonで詳細を見る</a>
         </div>
       </div>
     </div>
@@ -62,7 +62,7 @@ date: 2026-08-17 13:09:16 +0900
           </p>
         </div>
         <div class="card-footer bg-transparent border-top-0">
-          <a href="https://amzn.to/4quE54T" target="_blank" rel="noopener noreferrer" class="btn btn-outline-info btn-sm">Amazonで詳細を見る</a>
+          <a href="https://www.amazon.co.jp/dp/B003004HSI?th=1&linkCode=ll2&tag=funyapar0d-22&linkId=34bba644509a39f8c0f4be75e2b469d4&ref_=as_li_ss_tl" target="_blank" rel="noopener noreferrer" class="btn btn-outline-info btn-sm">Amazonで詳細を見る</a>
         </div>
       </div>
     </div>
@@ -84,7 +84,7 @@ date: 2026-08-17 13:09:16 +0900
           </p>
         </div>
         <div class="card-footer bg-transparent border-top-0">
-          <a href="https://amzn.to/45v9VoE" target="_blank" rel="noopener noreferrer" class="btn btn-outline-info btn-sm">Amazonで詳細を見る</a>
+          <a href="https://www.amazon.co.jp/dp/B01M1UWGPN?&linkCode=ll2&tag=funyapar0d-22&linkId=3a055e1c2369c685b3b9815e7d6c9672&ref_=as_li_ss_tl" target="_blank" rel="noopener noreferrer" class="btn btn-outline-info btn-sm">Amazonで詳細を見る</a>
         </div>
       </div>
     </div>
@@ -133,7 +133,7 @@ date: 2026-08-17 13:09:16 +0900
           </p>
         </div>
         <div class="card-footer bg-transparent border-top-0">
-          <a href="https://amzn.to/45wOG5G" target="_blank" rel="noopener noreferrer" class="btn btn-outline-info btn-sm">Amazonで詳細を見る</a>
+          <a href="https://www.amazon.co.jp/dp/B09TVPYFC3?&linkCode=ll2&tag=funyapar0d-22&linkId=5a40c216a003dd3c743e82637d6a991d&ref_=as_li_ss_tl" target="_blank" rel="noopener noreferrer" class="btn btn-outline-info btn-sm">Amazonで詳細を見る</a>
         </div>
       </div>
     </div>

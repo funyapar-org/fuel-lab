@@ -68,7 +68,7 @@ date: 2026-10-28 04:52:00 +0900
     フロントガラスやフロントドアガラスにフィルムを貼る場合、道路運送車両の保安基準により<strong>「可視光透過率が70%以上」</strong>保持されている必要があります。
   </p>
   <p>
-    今回選んだフィルムは、高透明かつ優れた遮熱性を誇る <a href="https://amzn.to/4hmBdTz" target="_blank" rel="noopener noreferrer" class="link-warning">IKCS FGR-500</a> です（可視光透過率：89% / 赤外線カット率：88%）。
+    今回選んだフィルムは、高透明かつ優れた遮熱性を誇る <a href="https://www.amazon.co.jp/dp/B0C7ZWD4W9?&linkCode=ll2&tag=funyapar0d-22&linkId=308438ce58dca678e9b029b6449a8f83&ref_=as_li_ss_tl" target="_blank" rel="noopener noreferrer" class="link-warning">IKCS FGR-500</a> です（可視光透過率：89% / 赤外線カット率：88%）。
   </p>
 
   <div class="alert alert-warning my-3">
