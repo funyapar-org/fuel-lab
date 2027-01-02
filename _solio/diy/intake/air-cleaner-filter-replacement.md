@@ -381,6 +381,10 @@ date: 2026-11-16 05:50:00 +0900
         <span>【ソリオDIY】吸気系リフレッシュの決定版！スロットルバルブ清掃の手順と効果</span>
         <span class="badge bg-secondary rounded-pill">&rarr;</span>
       </a>
+      <a href="{{ site.baseurl }}/knowledge/air-filter-fuel-economy-na/" class="list-group-item list-group-item-action bg-body-tertiary border-secondary-subtle d-flex justify-content-between align-items-center">
+        <span>【車の知識】エアクリーナー交換で燃費は良くなる？効果が出にくい理由と「伸びるケース」の違い</span>
+        <span class="badge bg-secondary rounded-pill">&rarr;</span>
+      </a>
       <a href="{{ site.baseurl }}/knowledge/tire-air-pressure/" class="list-group-item list-group-item-action bg-body-tertiary border-secondary-subtle d-flex justify-content-between align-items-center">
         <span>【車の知識】タイヤ空気圧と燃費の関係｜適正値〜少し高めのメリット・デメリット</span>
         <span class="badge bg-secondary rounded-pill">&rarr;</span>
